@@ -10,7 +10,7 @@ I test web applications against the OWASP Top 10 — and I build the open-source
 
 📍 India · Open to remote work
 
-**Looking for:** Junior Penetration Tester / Application Security Engineer — remote roles.
+**Looking for:** Junior Penetration Tester / Application Security Engineer cybersecurity researcher — remote roles.
 
 ---
 
