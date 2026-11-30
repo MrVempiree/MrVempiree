@@ -21,13 +21,13 @@ Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, s
 - A CVE dataset contribution merged upstream: PR adding CVE-2020-36170 (Ultimate Member) to [gravion-ux/wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter)
 - 65 tests passing in [web-security-labs](https://github.com/MrVempiree/web-security-labs) — vulnerable + secure pairs, zero runtime dependencies
 - Two zero-dependency Python scanners, tested offline: [cors-hunter](https://github.com/MrVempiree/cors-hunter) and [takeover-check](https://github.com/MrVempiree/takeover-check)
-- 30 public repositories, MIT-licensed, built in 6 months
+- 29 public repositories, MIT-licensed, built in 6 months
 
 **Three doors in:**
 
-- **Offensive security** — the four flagship builds below: web-security-labs, cors-hunter + takeover-check, Aureluis-Ai, vulnledger
+- **Offensive security** — the six flagship builds below: web-security-labs, cors-hunter + takeover-check, Aureluis-Ai, vulnledger, ClipForge
 - **Research** — labs and scanner findings, documented with scope, method, impact and remediation
-- **AI** — [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai): multi-provider Telegram AI assistant, plus AI agents and prompt engineering
+- **AI** — [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai): multi-provider Telegram AI assistant, plus AI agents and prompt engineering — and [ClipForge](https://github.com/MrVempiree/ClipForge), an AI-agent skill that turns long-form video into short-form clips
 
 ---
 
@@ -89,7 +89,7 @@ recon → test → verify → report
 
 ## FLAGSHIP WORK
 
-Four flagship builds carry the portfolio. Each one exists because a real assessment kept hitting the same problem.
+Six flagship builds carry the portfolio. Each one exists because a real assessment kept hitting the same problem.
 
 | Project | The problem it solves |
 | --- | --- |
@@ -98,6 +98,7 @@ Four flagship builds carry the portfolio. Each one exists because a real assessm
 | [takeover-check](https://github.com/MrVempiree/takeover-check) | Dangling subdomains are takeover-prone and hard to spot manually. This matches CNAMEs against 15 service fingerprints and classifies them with evidence. |
 | [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) | AI assistants depend on one provider and fail when it does. This falls back Gemini → Groq → OpenRouter automatically, and returns code as files. |
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Findings live in scattered notes and chats. This is a self-hostable platform to import, prioritise, assign, track and export them, sanitised. |
+| [ClipForge](https://github.com/MrVempiree/ClipForge) | Long video needs to become short clips, and doing it by hand is slow. This AI-agent skill runs an 11-stage pipeline — inspection, editorial scoring, ffmpeg rendering and QC — to cut shorts from long-form video. 49/49 unit tests + 20/20 self-test checks, verified 30 Nov 2026. |
 
 **How the toolkit fits together** — **Hunt:** fingerprint and probe the target (cors-hunter, takeover-check, web-security-labs). **Verify:** reproduce each finding under enforced scope, with evidence, before believing it. **Report:** every tool emits scored, prioritised, remediation-ready output by default.
 
@@ -135,7 +136,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 30 | 65 | 01 |
+| 29 | 65 | 01 |
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** — open source on GitHub, MIT-licensed | **TESTS PASSING** — in web-security-labs, 65/65, 0 failing | **EXTERNAL CVE DATASET PR** — CVE-2020-36170, merged upstream |
 
@@ -159,11 +160,11 @@ XSS automation              █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 30 | 65 | 01 |
+| 29 | 65 | 01 |
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-30 public repositories, 65 measured tests in web-security-labs, 480 tests passing across my own repos (607 including fork upstream suites) — all executed 29 Nov 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 29 Nov 2026.
+29 public repositories, 65 measured tests in web-security-labs, 524 tests passing across my own repos (651 including fork upstream suites) — all executed 29–30 Nov 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 29–30 Nov 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
