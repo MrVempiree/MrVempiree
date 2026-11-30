@@ -1,4 +1,4 @@
-<img src="hero-banner.png" alt="Lavish Gangwar — Cybersecurity Engineer" width="100%"/>
+<img src="https://raw.githubusercontent.com/MrVempiree/portfolio/main/New%20premium%20banner.png" alt="Lavish Gangwar — Cybersecurity Engineer" width="100%"/>
 
 ### LAVISH GANGWAR
 
