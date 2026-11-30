@@ -6,7 +6,7 @@
 
 Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, subdomain takeover, XSS, SQL injection, broken access control, JWT and crypto misuse — and building the open-source tools that automate those checks. Every finding is reproduced in the lab and reported with proof.
 
-🌐 [Portfolio](https://mrvempiree.github.io/portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/mrvempiree) · 💻 [GitHub](https://github.com/MrVempiree) · ✉️ mrvempiree@gmail.com
+🌐 [Portfolio](https://mrvempiree.github.io/portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/mrvempiree) · 💻 [GitHub](https://github.com/MrVempiree) · ✉️ mrvempiree@gmail.com · 💚 [Fiverr](https://www.fiverr.com/mrvempiree)
 
 > **Open to opportunities** — Junior Penetration Tester / Application Security Engineer / Offensive Security roles (remote preferred, India) and freelance security-testing engagements: web, API and AI-chatbot assessments. Reach me on [LinkedIn](https://www.linkedin.com/in/mrvempiree).
 
@@ -181,6 +181,7 @@ XSS automation              █████████████████�
 | 💻 GitHub | [@MrVempiree](https://github.com/MrVempiree) |
 | 💼 LinkedIn | [mrvempiree](https://www.linkedin.com/in/mrvempiree) |
 | 🌍 Portfolio | [mrvempiree.github.io/portfolio](https://mrvempiree.github.io/portfolio/) |
+| 💚 Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
 | ✉️ Email | mrvempiree@gmail.com |
 | 📍 Based in | India · Open to remote work |
 
