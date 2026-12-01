@@ -96,9 +96,9 @@ Six flagship builds carry the portfolio. Each one exists because a real assessme
 | [web-security-labs](https://github.com/MrVempiree/web-security-labs) | Tutorials give you a payload. This gives you both sides of the fix — vulnerable + secure, in one file, with a test that fails if you break either. |
 | [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS flaws are easy to miss in review. This runs 6 targeted checks with evidence and a concrete fix per finding, in terminal, JSON and Markdown. |
 | [takeover-check](https://github.com/MrVempiree/takeover-check) | Dangling subdomains are takeover-prone and hard to spot manually. This matches CNAMEs against 15 service fingerprints and classifies them with evidence. |
-| [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) | AI assistants depend on one provider and fail when it does. This falls back Gemini → Groq → OpenRouter automatically, and returns code as files. |
+| [MrVempiree Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) | AI assistants depend on one provider and fail when it does. This falls back Gemini → Groq → OpenRouter automatically, and returns code as files. |
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Findings live in scattered notes and chats. This is a self-hostable platform to import, prioritise, assign, track and export them, sanitised. |
-| [ClipForge](https://github.com/MrVempiree/ClipForge) | Long video needs to become short clips, and doing it by hand is slow. This AI-agent skill runs an 11-stage pipeline — inspection, editorial scoring, ffmpeg rendering and QC — to cut shorts from long-form video. 49/49 unit tests + 20/20 self-test checks, verified 30 Nov 2026. |
+| [MrVempiree ClipForge](https://github.com/MrVempiree/ClipForge) | Long video needs to become short clips, and doing it by hand is slow. This AI-agent skill runs an 11-stage pipeline — inspection, editorial scoring, ffmpeg rendering and QC — to cut shorts from long-form video. 49/49 unit tests + 20/20 self-test checks, verified 30 Nov 2026. |
 
 **How the toolkit fits together** — **Hunt:** fingerprint and probe the target (cors-hunter, takeover-check, web-security-labs). **Verify:** reproduce each finding under enforced scope, with evidence, before believing it. **Report:** every tool emits scored, prioritised, remediation-ready output by default.
 
