@@ -164,7 +164,7 @@ XSS automation              █████████████████�
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-34 public repositories, 65 measured tests in web-security-labs, 1,051 tests passing across my own repos (1,178 including fork upstream suites) — all executed 29–30 Nov 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 29–30 Nov 2026.
+34 public repositories, 65 measured tests in web-security-labs, 1,166 tests passing across my own repos (1,293 including fork upstream suites) — re-verified 2 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 2 Dec 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
