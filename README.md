@@ -21,7 +21,7 @@ Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, s
 - A CVE dataset contribution merged upstream: PR adding CVE-2020-36170 (Ultimate Member) to [gravion-ux/wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter)
 - 65 tests passing in [web-security-labs](https://github.com/MrVempiree/web-security-labs) — vulnerable + secure pairs, zero runtime dependencies
 - Two lightweight Python scanners, tested offline: [cors-hunter](https://github.com/MrVempiree/cors-hunter) (zero-dependency) and [takeover-check](https://github.com/MrVempiree/takeover-check) (one dependency, dnspython)
-- 34 public repositories, MIT-licensed, built in 6 months
+- 40 public repositories, MIT-licensed, built in 6 months
 
 **Three doors in:**
 
@@ -104,6 +104,21 @@ Six flagship builds carry the portfolio. Each one exists because a real assessme
 
 ---
 
+## NEW IN DECEMBER 2026
+
+Six new tools, shipped December 2026:
+
+| Project | What it does |
+| --- | --- |
+| [bundle-secrets](https://github.com/MrVempiree/bundle-secrets) | Find hardcoded API secrets in shipped JavaScript bundles — and prove which ones the app actually uses. |
+| [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) | Live security scanner for MCP servers — prompt injection, tool poisoning, secret leaks and unsafe tools, tested against the running server. |
+| [jailbreak-harness](https://github.com/MrVempiree/jailbreak-harness) | Red-team harness for LLM apps — run categorized jailbreak and prompt-injection campaigns against any OpenAI-compatible endpoint and get a graded report. |
+| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | API security tester — finds BOLA/IDOR, broken auth and excessive data exposure with safe unauthenticated probes. |
+| [tlsgrade](https://github.com/MrVempiree/tlsgrade) | Grade any site's TLS and security headers A-F — live handshake analysis, CSP parsing, cookie flags, exact fixes. |
+| [bounty-recon-kit](https://github.com/MrVempiree/bounty-recon-kit) | Bug-bounty recon pipeline — subdomains, live hosts, tech detection and redirect-param discovery in one CLI. |
+
+---
+
 ## CASE STUDIES
 
 Short version of four pieces of work — the problem, what I did, and the outcome that can be checked.
@@ -136,7 +151,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 34 | 65 | 01 |
+| 40 | 65 | 01 |
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** — open source on GitHub, MIT-licensed | **TESTS PASSING** — in web-security-labs, 65/65, 0 failing | **EXTERNAL CVE DATASET PR** — CVE-2020-36170, merged upstream |
 
@@ -160,11 +175,11 @@ XSS automation              █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 34 | 65 | 01 |
+| 40 | 65 | 01 |
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-34 public repositories, 65 measured tests in web-security-labs, 1,166 tests passing across my own repos (1,293 including fork upstream suites) — re-verified 2 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 2 Dec 2026.
+40 public repositories, 65 measured tests in web-security-labs, __TOTAL_TESTS__ tests passing across my own repos (1,293 + __NEW_TESTS_TOTAL__ including fork upstream suites) — re-verified 2 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 2 Dec 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
