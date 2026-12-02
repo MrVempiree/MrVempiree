@@ -2,7 +2,7 @@
 
 ### LAVISH GANGWAR
 
-**Cybersecurity Engineer · Application Security · Web Penetration Testing · Offensive Security**
+**Junior Application Security Engineer · Web & API Security · Python Security Automation**
 
 Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, subdomain takeover, XSS, SQL injection, broken access control, JWT and crypto misuse — and building the open-source tools that automate those checks. Every finding is reproduced in the lab and reported with proof.
 
@@ -25,9 +25,9 @@ Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, s
 
 **Three doors in:**
 
-- **Offensive security** — the six flagship builds below: web-security-labs, cors-hunter + takeover-check, Aureluis-Ai, vulnledger, ClipForge
+- **Offensive security** — the six flagship builds below: web-security-labs, fang-sast, vulnledger, cors-hunter, api-bola-scan, prompt-shield
 - **Research** — labs and scanner findings, documented with scope, method, impact and remediation
-- **AI** — [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai): multi-provider Telegram AI assistant, plus AI agents and prompt engineering — and [ClipForge](https://github.com/MrVempiree/ClipForge), an AI-agent skill that turns long-form video into short-form clips
+- **AI (secondary specialisation)** — [prompt-shield](https://github.com/MrVempiree/prompt-shield): LLM prompt-injection and jailbreak testing with canary leak detection — plus [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai), a multi-provider Telegram AI assistant, and [ClipForge](https://github.com/MrVempiree/ClipForge), an AI-agent skill that turns long-form video into short-form clips
 
 ---
 
@@ -89,18 +89,35 @@ recon → test → verify → report
 
 ## FLAGSHIP WORK
 
-Six flagship builds carry the portfolio. Each one exists because a real assessment kept hitting the same problem.
+Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — web and API security first, Python security automation throughout, LLM security second. Each one explains the problem, what I built, the evidence, and the limits.
 
-| Project | The problem it solves |
-| --- | --- |
-| [web-security-labs](https://github.com/MrVempiree/web-security-labs) | Tutorials give you a payload. This gives you both sides of the fix — vulnerable + secure, in one file, with a test that fails if you break either. |
-| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS flaws are easy to miss in review. This runs 7 targeted checks with evidence and a concrete fix per finding, in terminal, JSON and Markdown. |
-| [takeover-check](https://github.com/MrVempiree/takeover-check) | Dangling subdomains are takeover-prone and hard to spot manually. This matches CNAMEs against 15 service fingerprints and classifies them with evidence. |
-| [MrVempiree Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) | AI assistants depend on one provider and fail when it does. This falls back Gemini → Groq → OpenRouter automatically, and returns code as files. |
-| [vulnledger](https://github.com/MrVempiree/vulnledger) | Findings live in scattered notes and chats. This is a self-hostable platform to import, prioritise, assign, track and export them, sanitised. |
-| [MrVempiree ClipForge](https://github.com/MrVempiree/ClipForge) | Long video needs to become short clips, and doing it by hand is slow. This AI-agent skill runs an 11-stage pipeline — inspection, editorial scoring, ffmpeg rendering and QC — to cut shorts from long-form video. 49/49 unit tests + 20/20 self-test checks, verified 30 Nov 2026. |
+### 1. [web-security-labs](https://github.com/MrVempiree/web-security-labs) — learn the flaw by fixing it
 
-**How the toolkit fits together** — **Hunt:** fingerprint and probe the target (cors-hunter, takeover-check, web-security-labs). **Verify:** reproduce each finding under enforced scope, with evidence, before believing it. **Report:** every tool emits scored, prioritised, remediation-ready output by default.
+**Problem:** Reading about XSS, SQL injection and broken access control doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. **Implementation:** A zero-dependency TypeScript lab server where each lab ships both the vulnerable implementation and the remediated one, with walkthroughs showing both behaviours verbatim. **Evidence:** 65/65 tests passing (locally executed and in CI on a Node 22/24 matrix, typecheck clean), and the only repo in the account with a fork received. **Limitations:** Three lab classes only (XSS, SQLi, broken access control) — no SSRF, CSRF or auth labs; a teaching environment, not a production system.
+
+### 2. [fang-sast](https://github.com/MrVempiree/fang-sast) — secure code review, dependency-free
+
+**Problem:** Small teams need a fast, dependency-free way to catch common security flaws in Python and JavaScript/TypeScript before code review. **Implementation:** A zero-dependency SAST-lite scanner — a regex rule engine with string-literal-aware matching, secret detection with entropy heuristics, `.sastignore` and inline suppression, and CI exit codes for gating. **Evidence:** 120/120 tests passing (verified with both unittest and pytest) on clean/vulnerable fixture pairs; CI green on Python 3.11/3.12. **Limitations:** Pattern-based only — no AST parsing and no data-flow/taint analysis, so it can miss context-dependent bugs; the README says so explicitly and it is not a replacement for Semgrep or Bandit.
+
+### 3. [vulnledger](https://github.com/MrVempiree/vulnledger) — findings management, full-stack
+
+**Problem:** Security findings scattered across chat messages and spreadsheets don't get fixed — teams need one place to import, prioritise, assign, track and report them. **Implementation:** A self-hostable full-stack platform (Express + Drizzle + PostgreSQL API, React + Vite UI, shared typed contracts, DB migrations, Docker Compose) with a documented threat model, security design and incident-response plan. **Evidence:** Web suite 5/5 passing; API suite 12 tests counted from source; CI runs format, lint, typecheck, tests, build, audit and secret-scan steps. **Limitations:** CI is currently red at the API-test step only — it needs a `TEST_DATABASE_URL` repo secret that is not yet set — and a drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded, with an approved upgrade still to land; there is no end-to-end test job yet.
+
+### 4. [cors-hunter](https://github.com/MrVempiree/cors-hunter) — CORS checks with correct browser semantics
+
+**Problem:** A misconfigured CORS policy can let a malicious site read another site's authenticated responses — but most checkers get the browser semantics wrong, and a dead target can silently pass as "clean". **Implementation:** A stdlib-only Python scanner with seven checks (wildcard, reflected and null origins, preflight) and a severity model calibrated to real browser behaviour, emitting evidence-rich JSON, Markdown and terminal reports with a `--fail-on` CI gate. **Evidence:** 40/40 tests passing on main today; 48/48 on the review branch that fixes unreachable-target handling (8 new regression tests); CI green on Python 3.11/3.12. **Limitations:** Unreachable targets are now reported inconclusive (exit 2) — that fix is on a review branch pending merge; there is no allowlist/scope-file flag, so the operator's target list is the only scope control.
+
+### 5. [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) — API security, read-only by design
+
+**Problem:** Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. **Implementation:** A stdlib-only Python API tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication and excessive data exposure, with OpenAPI-spec input and JSON output. **Evidence:** 12/12 tests passing against a local fixture API with planted vulnerabilities (clean endpoints correctly unflagged); the read-only, unauthenticated-only design was verified in source, not just claimed. **Limitations:** Unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing; a focused probe, not full API security testing.
+
+### 6. [prompt-shield](https://github.com/MrVempiree/prompt-shield) — LLM security (secondary specialisation)
+
+**Problem:** LLM apps leak system prompts, canary secrets and tool access through prompt injection — and teams need a CI-safe way to test for that before shipping. **Implementation:** A zero-dependency Python toolkit with 42 probes across injection, canary-leak, data-exfiltration, tool-abuse and indirect/RAG injection categories, mock and OpenAI-compatible HTTP targets, a heuristic classifier, severity-weighted risk scoring and per-failure remediation guidance. **Evidence:** 80/80 tests passing; all 42 probes verified by loading the probe data; CI green on Python 3.11/3.12. **Limitations:** The classifier is heuristic pattern matching, not a ground-truth judge; probes are CI-safe marker-word tests rather than genuine adversarial red-teaming (that is jailbreak-harness's role — the two projects are kept separate deliberately).
+
+**How the toolkit fits together** — **Hunt:** probe the target (cors-hunter, api-bola-scan, web-security-labs). **Review:** read the code for flaws (fang-sast). **Manage:** track findings to fixed (vulnledger). **AI, secondary:** test LLM apps before shipping (prompt-shield). **Verify:** reproduce each finding under enforced scope, with evidence, before believing it. **Report:** every tool emits scored, prioritised, remediation-ready output by default.
+
+Also in the toolkit: [takeover-check](https://github.com/MrVempiree/takeover-check) — subdomain-takeover checker, first alternate for this list (45 tests on main; a CNAME-matching fix is on a review branch) — plus [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) and [ClipForge](https://github.com/MrVempiree/ClipForge). The six newest tools are in NEW IN DECEMBER 2026 below.
 
 ---
 
@@ -126,7 +143,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 ### 1. web-security-labs — learning the flaw by fixing it
 
 **Problem.** Most XSS / SQLi tutorials hand you a payload and a `curl` command. You never see why the fix works.
-**What I built.** [web-security-labs](https://github.com/MrVempiree/web-security-labs) — XSS, SQL injection and IDOR labs, each with a vulnerable implementation and a remediated one side by side.
+**What I built.** [web-security-labs](https://github.com/MrVempiree/web-security-labs) — XSS, SQL injection and broken-access-control labs, each with a vulnerable implementation and a remediated one side by side.
 **Outcome.** 65 tests passing, 0 failing, zero runtime dependencies. The server binds to `127.0.0.1` only and refuses non-loopback binds, so deliberately vulnerable code cannot be deployed by accident.
 
 ### 2. cors-hunter & takeover-check — scanners that explain the fix
