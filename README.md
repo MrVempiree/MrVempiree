@@ -139,7 +139,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 **Problem.** A Telegram AI bot tied to one provider stops working when that provider rate-limits or retires a model.
 **What I built.** [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) — TypeScript monorepo, Node 24, pnpm workspaces. Gemini → Groq → OpenRouter fallback, live `/ping` checks, code generation returned as downloadable files, admin controls that fail closed.
-**Outcome.** Shipped and self-hostable with your own keys. Verified 29 Nov 2026: new vitest suite 26/26 passing, typecheck clean, `/clearall` really clears sessions. Next milestone: persistent sessions.
+**Outcome.** Shipped and self-hostable with your own keys. Vitest suite 56/56 passing, typecheck clean, `/clearall` really clears sessions. Persistent sessions shipped Dec 2026.
 
 ### 4. CVE dataset contribution — proof in someone else's repo
 
@@ -179,7 +179,7 @@ XSS automation              █████████████████�
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-40 public repositories, 65 measured tests in web-security-labs, 1282 tests passing across my own repos (1,409 including fork upstream suites) — re-verified 2 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 2 Dec 2026.
+40 public repositories, 65 measured tests in web-security-labs, 1342 tests passing across my own repos (1,469 including fork upstream suites) — re-verified 2 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 2 Dec 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
