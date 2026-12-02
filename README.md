@@ -6,9 +6,9 @@
 
 Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, subdomain takeover, XSS, SQL injection, broken access control, JWT and crypto misuse — and building the open-source tools that automate those checks. Every finding is reproduced in the lab and reported with proof.
 
-🌐 [Portfolio](https://mrvempiree.github.io/portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/mrvempiree) · 💻 [GitHub](https://github.com/MrVempiree) · ✉️ mrvempiree@gmail.com · 💚 [Fiverr](https://www.fiverr.com/mrvempiree)
+🌐 [Portfolio](https://mrvempiree.github.io/portfolio/) · 💻 [GitHub](https://github.com/MrVempiree) · ✉️ mrvempiree@gmail.com · 💚 [Fiverr](https://www.fiverr.com/mrvempiree)
 
-> **Open to opportunities** — Junior Penetration Tester / Application Security Engineer / Offensive Security roles (remote preferred, India) and freelance security-testing engagements: web, API and AI-chatbot assessments. Reach me on [LinkedIn](https://www.linkedin.com/in/mrvempiree).
+> **Open to opportunities** — Junior Penetration Tester / Application Security Engineer / Offensive Security roles (remote preferred, India) and freelance security-testing engagements: web, API and AI-chatbot assessments. Reach me by email, on GitHub or on Fiverr.
 
 ---
 
@@ -20,7 +20,7 @@ Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, s
 
 - A CVE dataset contribution merged upstream: PR adding CVE-2020-36170 (Ultimate Member) to [gravion-ux/wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter)
 - 65 tests passing in [web-security-labs](https://github.com/MrVempiree/web-security-labs) — vulnerable + secure pairs, zero runtime dependencies
-- Two zero-dependency Python scanners, tested offline: [cors-hunter](https://github.com/MrVempiree/cors-hunter) and [takeover-check](https://github.com/MrVempiree/takeover-check)
+- Two lightweight Python scanners, tested offline: [cors-hunter](https://github.com/MrVempiree/cors-hunter) (zero-dependency) and [takeover-check](https://github.com/MrVempiree/takeover-check) (one dependency, dnspython)
 - 34 public repositories, MIT-licensed, built in 6 months
 
 **Three doors in:**
@@ -50,7 +50,7 @@ recon → test → verify → report
 
 ### 02 / LIFE OUTSIDE THE COMMIT
 
-1. **Building security tools** — zero-dependency Python scanners, each shipped with a real test suite, run and passing.
+1. **Building security tools** — lightweight Python scanners, each shipped with a real test suite, run and passing.
 2. **Web security labs** — hands-on practice material for the flaws I hunt, in web-security-labs.
 3. **AI development** — AI applications, AI agents and automation, and prompt engineering for code and file analysis.
 4. **Open-source collaboration** — trading pull requests, reviews and fixes with fellow researchers.
@@ -94,7 +94,7 @@ Six flagship builds carry the portfolio. Each one exists because a real assessme
 | Project | The problem it solves |
 | --- | --- |
 | [web-security-labs](https://github.com/MrVempiree/web-security-labs) | Tutorials give you a payload. This gives you both sides of the fix — vulnerable + secure, in one file, with a test that fails if you break either. |
-| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS flaws are easy to miss in review. This runs 6 targeted checks with evidence and a concrete fix per finding, in terminal, JSON and Markdown. |
+| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS flaws are easy to miss in review. This runs 7 targeted checks with evidence and a concrete fix per finding, in terminal, JSON and Markdown. |
 | [takeover-check](https://github.com/MrVempiree/takeover-check) | Dangling subdomains are takeover-prone and hard to spot manually. This matches CNAMEs against 15 service fingerprints and classifies them with evidence. |
 | [MrVempiree Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) | AI assistants depend on one provider and fail when it does. This falls back Gemini → Groq → OpenRouter automatically, and returns code as files. |
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Findings live in scattered notes and chats. This is a self-hostable platform to import, prioritise, assign, track and export them, sanitised. |
@@ -117,7 +117,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 ### 2. cors-hunter & takeover-check — scanners that explain the fix
 
 **Problem.** CORS and subdomain takeover flaws are found late, and reports rarely say how to fix them.
-**What I built.** Two zero-dependency Python scanners, tested offline with mocked HTTP. Each finding shows the request/response evidence and a concrete remediation, with `--fail-on` exit codes for CI.
+**What I built.** Two lightweight Python scanners, tested offline with mocked HTTP — cors-hunter zero-dependency, takeover-check one dependency (dnspython). Each finding shows the request/response evidence and a concrete remediation, with `--fail-on` exit codes for CI.
 **Outcome.** Both tools are CI-runnable, with terminal, JSON and Markdown reporting. They are the most reused tools on this profile for authorised testing.
 
 ### 3. Aureluis-Ai — a self-hosted AI assistant that does not depend on one provider
@@ -140,10 +140,10 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** — open source on GitHub, MIT-licensed | **TESTS PASSING** — in web-security-labs, 65/65, 0 failing | **EXTERNAL CVE DATASET PR** — CVE-2020-36170, merged upstream |
 
-- **Tooling author** — flagship scanners are zero-dependency Python, fully unit-tested offline, with terminal, JSON and Markdown reporting.
+- **Tooling author** — flagship scanners are lightweight Python (cors-hunter zero-dependency; takeover-check one dependency, dnspython), fully unit-tested offline, with terminal, JSON and Markdown reporting.
 - **Offensive security** — web penetration testing, vulnerability assessment and security automation, authorised testing only.
 - **Open-source contributor** — pull request adding CVE-2020-36170 to the [wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) CVE dataset.
-- **GitHub achievements** — Quickdraw and YOLO, live on this profile.
+- **GitHub achievements** — Pull Shark, Quickdraw and YOLO, live on this profile.
 
 **CORE CRAFT**
 
@@ -179,7 +179,6 @@ XSS automation              █████████████████�
 |  |  |
 | --- | --- |
 | 💻 GitHub | [@MrVempiree](https://github.com/MrVempiree) |
-| 💼 LinkedIn | [mrvempiree](https://www.linkedin.com/in/mrvempiree) |
 | 🌍 Portfolio | [mrvempiree.github.io/portfolio](https://mrvempiree.github.io/portfolio/) |
 | 💚 Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
 | ✉️ Email | mrvempiree@gmail.com |
