@@ -101,7 +101,7 @@ Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — 
 
 ### 3. [vulnledger](https://github.com/MrVempiree/vulnledger) — findings management, full-stack
 
-**Problem:** Security findings scattered across chat messages and spreadsheets don't get fixed — teams need one place to import, prioritise, assign, track and report them. **Implementation:** A self-hostable full-stack platform (Express + Drizzle + PostgreSQL API, React + Vite UI, shared typed contracts, DB migrations, Docker Compose) with a documented threat model, security design and incident-response plan. **Evidence:** Web suite 5/5 passing; API suite 12 tests counted from source; CI runs format, lint, typecheck, tests, build, audit and secret-scan steps. **Limitations:** CI is currently red at the API-test step only — it needs a `TEST_DATABASE_URL` repo secret that is not yet set — and a drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded, with an approved upgrade still to land; there is no end-to-end test job yet.
+**Problem:** Security findings scattered across chat messages and spreadsheets don't get fixed — teams need one place to import, prioritise, assign, track and report them. **Implementation:** A self-hostable full-stack platform (Express + Drizzle + PostgreSQL API, React + Vite UI, shared typed contracts, DB migrations, Docker Compose) with a documented threat model, security design and incident-response plan. **Evidence:** Web suite 5/5 passing; API suite 12/12 passing in CI (Postgres service + migrations, `TEST_DATABASE_URL` set); CI green on format, lint, typecheck, tests, build, audit and secret-scan. **Limitations:** a drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded, with an approved upgrade still to land; there is no end-to-end test job yet.
 
 ### 4. [cors-hunter](https://github.com/MrVempiree/cors-hunter) — CORS checks with correct browser semantics
 
@@ -109,7 +109,7 @@ Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — 
 
 ### 5. [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) — API security, read-only by design
 
-**Problem:** Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. **Implementation:** A stdlib-only Python API tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication and excessive data exposure, with OpenAPI-spec input and JSON output. **Evidence:** 12/12 tests passing against a local fixture API with planted vulnerabilities (clean endpoints correctly unflagged); the read-only, unauthenticated-only design was verified in source, not just claimed. **Limitations:** Unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing; a focused probe, not full API security testing.
+**Problem:** Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. **Implementation:** A stdlib-only Python API tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication and excessive data exposure, with OpenAPI-spec input and JSON output. **Evidence:** 25/25 tests passing against a local fixture API with planted vulnerabilities (clean endpoints correctly unflagged); the read-only, unauthenticated-only design was verified in source, not just claimed. **Limitations:** Unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing; a focused probe, not full API security testing.
 
 ### 6. [prompt-shield](https://github.com/MrVempiree/prompt-shield) — LLM security (secondary specialisation)
 
@@ -196,7 +196,7 @@ XSS automation              █████████████████�
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-40 public repositories, 65 measured tests in web-security-labs, 1349 tests passing across my own repos (1,476 including fork upstream suites) — re-verified 5 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 5 Dec 2026.
+40 public repositories, 65 measured tests in web-security-labs, 1374 tests passing across my own repos (1,501 including fork upstream suites) — re-verified 5 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 5 Dec 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
