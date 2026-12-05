@@ -8,7 +8,7 @@ Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, s
 
 🌐 [Portfolio](https://mrvempiree.github.io/portfolio/) · 💻 [GitHub](https://github.com/MrVempiree) · ✉️ mrvempiree@gmail.com · 💚 [Fiverr](https://www.fiverr.com/mrvempiree)
 
-> **Open to opportunities** — Junior Penetration Tester / Application Security Engineer / Offensive Security roles (remote preferred, India) and freelance security-testing engagements: web, API and AI-chatbot assessments. Reach me by email, on GitHub or on Fiverr.
+> **Open to opportunities** — Junior Application Security Engineer roles — Web & API Security, Python Security Automation (remote preferred, India) and freelance security-testing engagements: web, API and AI-chatbot assessments. Reach me by email, on GitHub or on Fiverr.
 
 ---
 
@@ -105,7 +105,7 @@ Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — 
 
 ### 4. [cors-hunter](https://github.com/MrVempiree/cors-hunter) — CORS checks with correct browser semantics
 
-**Problem:** A misconfigured CORS policy can let a malicious site read another site's authenticated responses — but most checkers get the browser semantics wrong, and a dead target can silently pass as "clean". **Implementation:** A stdlib-only Python scanner with seven checks (wildcard, reflected and null origins, preflight) and a severity model calibrated to real browser behaviour, emitting evidence-rich JSON, Markdown and terminal reports with a `--fail-on` CI gate. **Evidence:** 40/40 tests passing on main today; 48/48 on the review branch that fixes unreachable-target handling (8 new regression tests); CI green on Python 3.11/3.12. **Limitations:** Unreachable targets are now reported inconclusive (exit 2) — that fix is on a review branch pending merge; there is no allowlist/scope-file flag, so the operator's target list is the only scope control.
+**Problem:** A misconfigured CORS policy can let a malicious site read another site's authenticated responses — but most checkers get the browser semantics wrong, and a dead target can silently pass as "clean". **Implementation:** A stdlib-only Python scanner with seven checks (wildcard, reflected and null origins, preflight) and a severity model calibrated to real browser behaviour, emitting evidence-rich JSON, Markdown and terminal reports with a `--fail-on` CI gate. **Evidence:** 48/48 tests passing on main (includes 8 new regression tests for unreachable-target handling, merged 2 Dec 2026); CI green on Python 3.11/3.12. **Limitations:** Unreachable targets are now reported inconclusive (exit 2); there is no allowlist/scope-file flag, so the operator's target list is the only scope control.
 
 ### 5. [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) — API security, read-only by design
 
@@ -117,7 +117,7 @@ Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — 
 
 **How the toolkit fits together** — **Hunt:** probe the target (cors-hunter, api-bola-scan, web-security-labs). **Review:** read the code for flaws (fang-sast). **Manage:** track findings to fixed (vulnledger). **AI, secondary:** test LLM apps before shipping (prompt-shield). **Verify:** reproduce each finding under enforced scope, with evidence, before believing it. **Report:** every tool emits scored, prioritised, remediation-ready output by default.
 
-Also in the toolkit: [takeover-check](https://github.com/MrVempiree/takeover-check) — subdomain-takeover checker, first alternate for this list (45 tests on main; a CNAME-matching fix is on a review branch) — plus [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) and [ClipForge](https://github.com/MrVempiree/ClipForge). The six newest tools are in NEW IN DECEMBER 2026 below.
+Also in the toolkit: [takeover-check](https://github.com/MrVempiree/takeover-check) — subdomain-takeover checker, first alternate for this list (49 tests on main, including the merged CNAME-matching fix) — plus [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) and [ClipForge](https://github.com/MrVempiree/ClipForge). The six newest tools are in NEW IN DECEMBER 2026 below.
 
 ---
 
@@ -196,7 +196,7 @@ XSS automation              █████████████████�
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-40 public repositories, 65 measured tests in web-security-labs, 1349 tests passing across my own repos (1,476 including fork upstream suites) — re-verified 2 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 2 Dec 2026.
+40 public repositories, 65 measured tests in web-security-labs, 1349 tests passing across my own repos (1,476 including fork upstream suites) — re-verified 5 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 5 Dec 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
