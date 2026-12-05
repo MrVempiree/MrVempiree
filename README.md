@@ -1,12 +1,12 @@
 <img src="https://raw.githubusercontent.com/MrVempiree/portfolio/main/New%20premium%20banner.png" alt="Lavish Gangwar — Cybersecurity Engineer" width="100%"/>
 
-### LAVISH GANGWAR
+# LAVISH GANGWAR
 
 **Junior Application Security Engineer · Web & API Security · Python Security Automation**
 
 Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, subdomain takeover, XSS, SQL injection, broken access control, JWT and crypto misuse — and building the open-source tools that automate those checks. Every finding is reproduced in the lab and reported with proof.
 
-🌐 [Portfolio](https://mrvempiree.github.io/portfolio/) · 💻 [GitHub](https://github.com/MrVempiree) · ✉️ mrvempiree@gmail.com · 💚 [Fiverr](https://www.fiverr.com/mrvempiree)
+🌐 [Portfolio](https://mrvempiree.github.io/portfolio/) · 💻 [GitHub](https://github.com/MrVempiree) · ✉️ [mrvempiree@gmail.com](mailto:mrvempiree@gmail.com) · 💚 [Fiverr](https://www.fiverr.com/mrvempiree)
 
 > **Open to opportunities** — Junior Application Security Engineer roles — Web & API Security, Python Security Automation (remote preferred, India) and freelance security-testing engagements: web, API and AI-chatbot assessments. Reach me by email, on GitHub or on Fiverr.
 
@@ -63,7 +63,7 @@ recon → test → verify → report
 
 ---
 
-## 03 / MY ONLINE ROOM
+### 03 / MY ONLINE ROOM
 
 <img src="orbit-diagram.png" alt="Tech orbit — Web Security, Offensive Security, Bug Bounty, Python, AI Security, Burp Suite" width="100%"/>
 
@@ -179,14 +179,10 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 **CORE CRAFT**
 
-```
-Web application pentesting  ████████████████████
-CORS & browser trust flaws  ████████████████████
-Subdomain takeover & DNS    ████████████████████
-XSS automation              ████████████████████
-```
-
-*Bars mark focus areas, not scores.*
+- Web application pentesting
+- CORS & browser trust flaws
+- Subdomain takeover & DNS
+- XSS automation
 
 ---
 
@@ -198,9 +194,9 @@ XSS automation              █████████████████�
 
 40 public repositories, 65 measured tests in web-security-labs, 1374 tests passing across my own repos (1,501 including fork upstream suites) — re-verified 5 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 5 Dec 2026.
 
-![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
-![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
-![GitHub streak stats for @MrVempiree](https://github-readme-streak-stats.herokuapp.com/?user=MrVempiree&theme=dark&hide_border=true)
+![GitHub stats card — headline numbers are in the text above](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
+![Top languages card — image only; headline numbers are in the text above](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
+![GitHub streak card — image only; headline numbers are in the text above](https://github-readme-streak-stats.herokuapp.com/?user=MrVempiree&theme=dark&hide_border=true)
 
 ---
 
@@ -211,9 +207,9 @@ XSS automation              █████████████████�
 |  |  |
 | --- | --- |
 | 💻 GitHub | [@MrVempiree](https://github.com/MrVempiree) |
-| 🌍 Portfolio | [mrvempiree.github.io/portfolio](https://mrvempiree.github.io/portfolio/) |
+| 🌍 Portfolio | [Portfolio](https://mrvempiree.github.io/portfolio/) |
 | 💚 Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
-| ✉️ Email | mrvempiree@gmail.com |
+| ✉️ Email | [mrvempiree@gmail.com](mailto:mrvempiree@gmail.com) |
 | 📍 Based in | India · Open to remote work |
 
 ---
