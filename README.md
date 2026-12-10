@@ -156,7 +156,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 **Problem.** A Telegram AI bot tied to one provider stops working when that provider rate-limits or retires a model.
 **What I built.** [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) — TypeScript monorepo, Node 24, pnpm workspaces. Gemini → Groq → OpenRouter fallback, live `/ping` checks, code generation returned as downloadable files, admin controls that fail closed.
-**Outcome.** Shipped and self-hostable with your own keys. Vitest suite 56/56 passing, typecheck clean, `/clearall` really clears sessions. Persistent sessions shipped Dec 2026.
+**Outcome.** Shipped and self-hostable with your own keys. Vitest suite 80/80 passing, typecheck clean, `/clearall` really clears sessions. Persistent sessions shipped Dec 2026.
 
 ### 4. CVE dataset contribution — proof in someone else's repo
 
@@ -196,7 +196,7 @@ XSS automation              █████████████████�
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-40 public repositories. 638 tests passing across 14 of my own repos — every suite executed locally and passing on 10 Dec 2026: web-security-labs 65, fang-sast 120, vulnledger 17 (API 12 + web 5), cors-hunter 48, api-bola-scan 25, prompt-shield 80, takeover-check 49, Aureluis-Ai 56, bundle-secrets 17, mcp-vuln-scan 18, tlsgrade 37, bounty-recon-kit 11, jailbreak-harness 25, ClipForge 50 unit + 20 self-test. Account created 29 May 2026 — 6 months of focused security work. Figures verified by running the suites on 10 Dec 2026.
+40 public repositories. 662 tests passing across 14 of my own repos — every suite executed locally and passing on 10 Dec 2026: web-security-labs 65, fang-sast 120, vulnledger 17 (API 12 + web 5), cors-hunter 48, api-bola-scan 25, prompt-shield 80, takeover-check 49, Aureluis-Ai 80, bundle-secrets 17, mcp-vuln-scan 18, tlsgrade 37, bounty-recon-kit 11, jailbreak-harness 25, ClipForge 50 unit + 20 self-test. Account created 29 May 2026 — 6 months of focused security work. Figures verified by running the suites on 10 Dec 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
