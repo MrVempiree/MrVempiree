@@ -18,7 +18,7 @@ Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, s
 
 **Strongest proof — all of it checkable:**
 
-- A CVE dataset contribution merged upstream: PR adding CVE-2020-36170 (Ultimate Member) to [gravion-ux/wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter)
+- A CVE dataset contribution merged upstream: [PR #1 adding CVE-2020-36170 (Ultimate Member)](https://github.com/gravion-ux/wp-cve-hunter/pull/1) to gravion-ux/wp-cve-hunter, merged 21 Nov 2026
 - 65 tests passing in [web-security-labs](https://github.com/MrVempiree/web-security-labs) — vulnerable + secure pairs, zero runtime dependencies
 - Two lightweight Python scanners, tested offline: [cors-hunter](https://github.com/MrVempiree/cors-hunter) (zero-dependency) and [takeover-check](https://github.com/MrVempiree/takeover-check) (one dependency, dnspython)
 - 40 public repositories, MIT-licensed, built in 6 months
@@ -93,7 +93,7 @@ Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — 
 
 ### 1. [web-security-labs](https://github.com/MrVempiree/web-security-labs) — learn the flaw by fixing it
 
-**Problem:** Reading about XSS, SQL injection and broken access control doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. **Implementation:** A zero-dependency TypeScript lab server where each lab ships both the vulnerable implementation and the remediated one, with walkthroughs showing both behaviours verbatim. **Evidence:** 65/65 tests passing (locally executed and in CI on a Node 22/24 matrix, typecheck clean), and the only repo in the account with a fork received. **Limitations:** Three lab classes only (XSS, SQLi, broken access control) — no SSRF, CSRF or auth labs; a teaching environment, not a production system.
+**Problem:** Reading about XSS, SQL injection and broken access control doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. **Implementation:** A zero-dependency TypeScript lab server where each lab ships both the vulnerable implementation and the remediated one, with walkthroughs showing both behaviours verbatim. **Evidence:** 65/65 tests passing (locally executed and in CI on a Node 22/24 matrix, typecheck clean), and one of two repos in the account with a fork received (the other is Aureluis-Ai). **Limitations:** Three lab classes only (XSS, SQLi, broken access control) — no SSRF, CSRF or auth labs; a teaching environment, not a production system.
 
 ### 2. [fang-sast](https://github.com/MrVempiree/fang-sast) — secure code review, dependency-free
 
@@ -162,7 +162,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 **Problem.** The WordPress CVE dataset in [gravion-ux/wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) was missing an entry.
 **What I did.** Submitted a PR adding CVE-2020-36170 (Ultimate Member) to the dataset.
-**Outcome.** An upstream contribution, reviewed in someone else's repository — the only third-party proof on this account, and the pattern I want to repeat.
+**Outcome.** [Merged upstream as PR #1](https://github.com/gravion-ux/wp-cve-hunter/pull/1) on 21 Nov 2026 — the only third-party proof on this account, and the pattern I want to repeat.
 
 ---
 
@@ -170,7 +170,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 | 40 | 65 | 01 |
 | --- | --- | --- |
-| **PUBLIC REPOSITORIES** — open source on GitHub, MIT-licensed | **TESTS PASSING** — in web-security-labs, 65/65, 0 failing | **EXTERNAL CVE DATASET PR** — CVE-2020-36170, merged upstream |
+| **PUBLIC REPOSITORIES** — open source on GitHub, MIT-licensed | **TESTS PASSING** — in web-security-labs, 65/65, 0 failing | **EXTERNAL CVE DATASET PR** — CVE-2020-36170, [merged upstream](https://github.com/gravion-ux/wp-cve-hunter/pull/1) (21 Nov 2026) |
 
 - **Tooling author** — flagship scanners are lightweight Python (cors-hunter zero-dependency; takeover-check one dependency, dnspython), fully unit-tested offline, with terminal, JSON and Markdown reporting.
 - **Offensive security** — web penetration testing, vulnerability assessment and security automation, authorised testing only.
@@ -196,7 +196,7 @@ XSS automation              █████████████████�
 | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **TESTS PASSING IN WEB-SECURITY-LABS** | **EXTERNAL PR** |
 
-40 public repositories, 65 measured tests in web-security-labs, 1374 tests passing across my own repos (1,501 including fork upstream suites) — re-verified 5 Dec 2026. Account created 29 May 2026 — 6 months of focused security work. Figures verified live on 5 Dec 2026.
+40 public repositories. 638 tests passing across 14 of my own repos — every suite executed locally and passing on 10 Dec 2026: web-security-labs 65, fang-sast 120, vulnledger 17 (API 12 + web 5), cors-hunter 48, api-bola-scan 25, prompt-shield 80, takeover-check 49, Aureluis-Ai 56, bundle-secrets 17, mcp-vuln-scan 18, tlsgrade 37, bounty-recon-kit 11, jailbreak-harness 25, ClipForge 50 unit + 20 self-test. Account created 29 May 2026 — 6 months of focused security work. Figures verified by running the suites on 10 Dec 2026.
 
 ![GitHub stats for @MrVempiree](https://github-readme-stats.vercel.app/api?username=MrVempiree&show_icons=true&theme=dark&hide_border=true)
 ![Top languages for @MrVempiree](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVempiree&layout=compact&theme=dark&hide_border=true)
