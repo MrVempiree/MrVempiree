@@ -19,6 +19,8 @@ Cybersecurity researcher working web, API and AI flaws — OWASP Top 10, CORS, s
 **Strongest proof — all of it checkable:**
 
 - A CVE dataset contribution merged upstream: [PR #1 adding CVE-2020-36170 (Ultimate Member)](https://github.com/gravion-ux/wp-cve-hunter/pull/1) to gravion-ux/wp-cve-hunter, merged 21 Nov 2026
+- **662 tests passing across 14 of my own repos** — every suite executed and passing on 10 Dec 2026 (itemised under GITHUB AT A GLANCE below)
+- Responsible disclosure, done properly: findings reproduced first, then reported privately with evidence, impact and a suggested fix — authorised testing only
 - 65 tests passing in [web-security-labs](https://github.com/MrVempiree/web-security-labs) — vulnerable + secure pairs, zero runtime dependencies
 - Two lightweight Python scanners, tested offline: [cors-hunter](https://github.com/MrVempiree/cors-hunter) (zero-dependency) and [takeover-check](https://github.com/MrVempiree/takeover-check) (one dependency, dnspython)
 - 40 public repositories, MIT-licensed, built in 6 months
@@ -89,7 +91,7 @@ recon → test → verify → report
 
 ## FLAGSHIP WORK
 
-Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — web and API security first, Python security automation throughout, LLM security second. Each one explains the problem, what I built, the evidence, and the limits.
+Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — web and API security first, Python security automation throughout, LLM security second. Each one explains the problem, what I built, the evidence, and the limits. Every flagship README includes a real Demo section with actual tool output: [web-security-labs](https://github.com/MrVempiree/web-security-labs#demo) · [fang-sast](https://github.com/MrVempiree/fang-sast#demo) · [vulnledger](https://github.com/MrVempiree/vulnledger#demo) · [cors-hunter](https://github.com/MrVempiree/cors-hunter#demo) · [api-bola-scan](https://github.com/MrVempiree/api-bola-scan#demo) · [prompt-shield](https://github.com/MrVempiree/prompt-shield#demo).
 
 ### 1. [web-security-labs](https://github.com/MrVempiree/web-security-labs) — learn the flaw by fixing it
 
@@ -136,6 +138,12 @@ Six new tools, shipped December 2026:
 
 ---
 
+## CURRENTLY BUILDING
+
+Next in the toolkit, in development now: checkers for OAuth/OIDC misconfiguration, GraphQL security, cloud-storage exposure, e-commerce business-logic tampering (price, quantity and coupon abuse) and AI-agent / MCP tool abuse. Each will be linked here once it is published with its test suite passing in CI — no links to work that is not live yet.
+
+---
+
 ## CASE STUDIES
 
 Short version of four pieces of work — the problem, what I did, and the outcome that can be checked.
@@ -150,7 +158,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 **Problem.** CORS and subdomain takeover flaws are found late, and reports rarely say how to fix them.
 **What I built.** Two lightweight Python scanners, tested offline with mocked HTTP — cors-hunter zero-dependency, takeover-check one dependency (dnspython). Each finding shows the request/response evidence and a concrete remediation, with `--fail-on` exit codes for CI.
-**Outcome.** Both tools are CI-runnable, with terminal, JSON and Markdown reporting. They are the most reused tools on this profile for authorised testing.
+**Outcome.** Both tools are CI-runnable, with terminal, JSON and Markdown reporting. They are built for authorised testing, with evidence and a concrete fix in every finding.
 
 ### 3. Aureluis-Ai — a self-hosted AI assistant that does not depend on one provider
 
@@ -218,4 +226,4 @@ XSS automation              █████████████████�
 
 ---
 
-*Test. Verify. Report.*
+*Profile updated 11 Dec 2026. Test. Verify. Report.*
