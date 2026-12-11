@@ -91,7 +91,7 @@ recon → test → verify → report
 
 ## FLAGSHIP WORK
 
-Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — web and API security first, Python security automation throughout, LLM security second. Each one explains the problem, what I built, the evidence, and the limits. Every flagship README includes a real Demo section with actual tool output: [web-security-labs](https://github.com/MrVempiree/web-security-labs#demo) · [fang-sast](https://github.com/MrVempiree/fang-sast#demo) · [vulnledger](https://github.com/MrVempiree/vulnledger#demo) · [cors-hunter](https://github.com/MrVempiree/cors-hunter#demo) · [api-bola-scan](https://github.com/MrVempiree/api-bola-scan#demo) · [prompt-shield](https://github.com/MrVempiree/prompt-shield#demo).
+Six flagship builds carry the portfolio, chosen for the roles I'm aiming at — web and API security first, Python security automation throughout, LLM security second. Each one explains the problem, what I built, the evidence, and the limits. The scanner/lab flagship READMEs include real Demo sections with actual tool output: [web-security-labs](https://github.com/MrVempiree/web-security-labs#demo) · [fang-sast](https://github.com/MrVempiree/fang-sast#demo) · [vulnledger](https://github.com/MrVempiree/vulnledger) · [cors-hunter](https://github.com/MrVempiree/cors-hunter#demo) · [api-bola-scan](https://github.com/MrVempiree/api-bola-scan#demo) · [prompt-shield](https://github.com/MrVempiree/prompt-shield#demo).
 
 ### 1. [web-security-labs](https://github.com/MrVempiree/web-security-labs) — learn the flaw by fixing it
 
