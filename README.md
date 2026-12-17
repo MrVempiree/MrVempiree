@@ -30,13 +30,13 @@ mrvempiree@gmail.com ·
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **788 automated tests passing across 14 of my public repos** —
+- **1,061 automated tests passing across 19 of my public repos** —
   itemised below; flagship suites updated and merged 17 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. (No company names, no bounty
   amounts — private reports stay private.)
-- **40 public repositories** (38 of my own, plus 2 forks), account
+- **45 public repositories** (43 of my own, plus 2 forks), account
   created 29 May 2026. The work is young; the test suites are how I make
   it checkable anyway.
 
@@ -107,24 +107,30 @@ A finding isn't real until it's reproduced, evidenced and written down.
 
 ---
 
-## Currently building
+## New tools — December 2026
 
-Next in the toolkit, in development now: checkers for OAuth/OIDC
-misconfiguration, GraphQL security, cloud-storage exposure, e-commerce
-business-logic tampering (price, quantity and coupon abuse), and
-AI-agent / MCP tool abuse. Each will be linked here once it is published
-with its test suite passing in CI — no links to work that is not live yet.
+Five new checkers, published 17 Dec 2026 with verified test suites:
+[oauth-audit](https://github.com/MrVempiree/oauth-audit) — OAuth2/OIDC
+misconfiguration (65 tests) ·
+[graphql-audit](https://github.com/MrVempiree/graphql-audit) — GraphQL
+security (45) ·
+[bucket-hunter](https://github.com/MrVempiree/bucket-hunter) — S3/GCS/Azure
+storage exposure (48) ·
+[cart-logic-scan](https://github.com/MrVempiree/cart-logic-scan) — e-commerce
+business-logic tampering: price, quantity and coupon abuse (45) ·
+[agent-shield](https://github.com/MrVempiree/agent-shield) — AI-agent / MCP
+tool abuse (70).
 
 ---
 
 ## The numbers, itemised
 
-788 tests passing across 14 of my own repos, flagship suites updated
+1,061 tests passing across 19 of my own repos, flagship suites updated
 and merged 17 Dec 2026: fang-sast 132, web-security-labs 86,
 prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 57,
 tlsgrade 37, api-bola-scan 43, jailbreak-harness 25, mcp-vuln-scan 18,
 bundle-secrets 31, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
-ClipForge 70 (50 unit + 20 self-test). If a number here ever disagrees
+ClipForge 70 (50 unit + 20 self-test), oauth-audit 65, graphql-audit 45, bucket-hunter 48, cart-logic-scan 45, agent-shield 70. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ---
