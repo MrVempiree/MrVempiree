@@ -26,8 +26,12 @@ mrvempiree@gmail.com ·
   [PR #1 adding CVE-2020-36170 (Ultimate Member)](https://github.com/gravion-ux/wp-cve-hunter/pull/1)
   to `gravion-ux/wp-cve-hunter`, merged 21 Nov 2026. This is currently my
   main third-party proof — I state that plainly rather than padding it.
-- **774 automated tests passing across 14 of my public repos** —
-  itemised below; flagship suites updated and merged 15 Dec 2026.
+  2 further upstream contributions open for review (CI green):
+  [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
+  and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
+  to `gravion-ux/wp-cve-hunter` — open, not merged yet.
+- **788 automated tests passing across 14 of my public repos** —
+  itemised below; flagship suites updated and merged 17 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. (No company names, no bounty
@@ -72,7 +76,7 @@ monorepo, 80/80 tests, CI green ·
 clipping skill, 50 unit + 20 self-test checks.
 
 **December 2026 wave:**
-[bundle-secrets](https://github.com/MrVempiree/bundle-secrets) (17 tests) ·
+[bundle-secrets](https://github.com/MrVempiree/bundle-secrets) (31 tests) ·
 [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) (18) ·
 [tlsgrade](https://github.com/MrVempiree/tlsgrade) (37) ·
 [bounty-recon-kit](https://github.com/MrVempiree/bounty-recon-kit) (11) ·
@@ -115,11 +119,11 @@ with its test suite passing in CI — no links to work that is not live yet.
 
 ## The numbers, itemised
 
-774 tests passing across 14 of my own repos, flagship suites updated
-and merged 15 Dec 2026: fang-sast 132, web-security-labs 86,
+788 tests passing across 14 of my own repos, flagship suites updated
+and merged 17 Dec 2026: fang-sast 132, web-security-labs 86,
 prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 57,
 tlsgrade 37, api-bola-scan 43, jailbreak-harness 25, mcp-vuln-scan 18,
-bundle-secrets 17, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
+bundle-secrets 31, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
 ClipForge 70 (50 unit + 20 self-test). If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
@@ -136,4 +140,4 @@ with a repo README, the repo README wins and this page gets fixed.
 | GitHub | [@MrVempiree](https://github.com/MrVempiree) |
 | Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
 
-*Profile updated 15 Dec 2026. Test. Verify. Report.*
+*Profile updated 17 Dec 2026. Test. Verify. Report.*
