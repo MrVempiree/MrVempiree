@@ -1,8 +1,8 @@
-<img src="https://raw.githubusercontent.com/MrVempiree/portfolio/main/New%20premium%20banner.png" alt="Lavish Gangwar — Cybersecurity Engineer" width="100%"/>
+<img src="https://raw.githubusercontent.com/MrVempiree/portfolio/main/New%20premium%20banner.png" alt="Lavish Gangwar — Cybersecurity Researcher" width="100%"/>
 
-# Lavish Gangwar — Junior Application Security Engineer
+# Lavish Gangwar — Cybersecurity Researcher
 
-**Web & API security · Python security automation · India, open to remote**
+**Web & API Security · Bug Bounty · AI Security · Python Security Automation · India, open to remote**
 
 I find web, API and AI-application flaws, reproduce them in a lab first,
 and build the open-source tools that automate those checks — so the same
@@ -14,7 +14,7 @@ can check.
 mrvempiree@gmail.com ·
 [Fiverr](https://www.fiverr.com/mrvempiree)
 
-> **Open to work:** Junior Application Security Engineer roles (remote
+> **Open to work:** Cybersecurity Researcher roles (remote
 > preferred) and authorised freelance web / API / AI-chatbot security
 > assessments. Fastest route: email.
 
@@ -139,7 +139,7 @@ with a repo README, the repo README wins and this page gets fixed.
 
 |  |  |
 |---|---|
-| Role sought | Junior Application Security Engineer — remote, based in India |
+| Role sought | Cybersecurity Researcher — remote, based in India |
 | Also available for | Authorised freelance web, API and AI-chatbot security assessments |
 | Email | mrvempiree@gmail.com |
 | Portfolio | [mrvempiree.github.io/portfolio](https://mrvempiree.github.io/portfolio/) |
