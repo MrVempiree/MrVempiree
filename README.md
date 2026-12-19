@@ -2,7 +2,7 @@
 
 # Lavish Gangwar — Cybersecurity Researcher
 
-**Web & API Security · Bug Bounty · AI Security · Python Security Automation · India, open to remote**
+**Web & API Security · Bug Bounty · AI Security · Rust + Python Security Automation · India, open to remote**
 
 I find web, API and AI-application flaws, reproduce them in a lab first,
 and build the open-source tools that automate those checks — so the same
@@ -30,13 +30,14 @@ mrvempiree@gmail.com ·
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **1,213 automated tests passing across 20 of my public repos** —
-  itemised below; latest addition vempire-bot published 19 Dec 2026.
+- **794 automated tests passing across 20 of my public repos** —
+  itemised below; nine security tools rebuilt in Rust and
+  vempire-bot v0.5.0, 19 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. Verified credits and fixes
   are listed below; private report details stay private.
-- **46 public repositories** (44 of my own, plus 2 forks), account
+- **36 public repositories** (34 of my own, plus 2 forks), account
   created 29 May 2026. The work is young; the test suites are how I make
   it checkable anyway.
 
@@ -68,17 +69,17 @@ Fixed or acknowledged by the vendor (no credit claimed):
 
 ## Flagship work
 
-Six builds carry the portfolio: web/API security first, Python automation
-throughout, LLM security second. All six have a Demo section with actual
+Six builds carry the portfolio: web/API security first, Rust and
+Python automation throughout, LLM security second. All six have a Demo section with actual
 tool output (vulnledger's is illustrative — it is a tracker, not a scanner).
 
 | Project | What it does | Tests | Demo |
 |---|---|---:|---|
-| [fang-sast](https://github.com/MrVempiree/fang-sast) | Zero-dependency SAST-lite for Python & JS/TS — secrets, SQLi, XSS sinks, weak crypto, with evidence + fix per finding | 136/136 | [Demo](https://github.com/MrVempiree/fang-sast#demo) |
+| [fang-sast](https://github.com/MrVempiree/fang-sast) | Zero-dependency Rust SAST-lite for Python & JS/TS — secrets, SQLi, XSS sinks, weak crypto, with evidence + fix per finding | 12/12 | [Demo](https://github.com/MrVempiree/fang-sast#demo) |
 | [web-security-labs](https://github.com/MrVempiree/web-security-labs) | XSS, SQL injection, broken-access-control & SSRF labs — vulnerable and remediated code side by side, proven different by tests | 88/88 | [Demo](https://github.com/MrVempiree/web-security-labs#demo) |
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Self-hostable findings-management platform (Express + PostgreSQL + React) — import, triage, assign, sanitised export. A tracker, not a scanner | API 12/12 · web 7/7 | [Demo](https://github.com/MrVempiree/vulnledger#demo) |
-| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 69/69 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
-| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | API tester for BOLA/IDOR, broken auth, excessive data exposure & unbounded-list enumeration — safe, read-only, unauthenticated probes only | 43/43 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
+| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | Rust CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 14/14 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
+| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | Rust API tester for BOLA/IDOR, broken auth, excessive data exposure & unbounded-list enumeration — safe, read-only, unauthenticated probes only | 15/15 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
 | [prompt-shield](https://github.com/MrVempiree/prompt-shield) | Prompt-injection & jailbreak testing for LLM apps — 42 probes, canary leak detection, graded report | 91/91 | [Demo](https://github.com/MrVempiree/prompt-shield#demo) |
 
 **How they fit together:** probe the target (cors-hunter, api-bola-scan) →
@@ -90,7 +91,7 @@ probes are not full API testing, and the READMEs say so.
 
 **Also worth a look:**
 [takeover-check](https://github.com/MrVempiree/takeover-check) —
-subdomain-takeover checker (25 services), 88/88 tests ·
+Rust subdomain-takeover checker (25 services), 13/13 tests ·
 [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) — self-hosted
 Telegram AI assistant (Gemini → Groq → OpenRouter fallback), TypeScript
 monorepo, 80/80 tests, CI green ·
@@ -98,7 +99,7 @@ monorepo, 80/80 tests, CI green ·
 clipping skill, 50 unit + 20 self-test checks.
 
 **December 2026 wave:**
-[bundle-secrets](https://github.com/MrVempiree/bundle-secrets) (31 tests) ·
+[bundle-secrets](https://github.com/MrVempiree/bundle-secrets) (Rust, 12 tests) ·
 [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) (18) ·
 [tlsgrade](https://github.com/MrVempiree/tlsgrade) (37) ·
 [bounty-recon-kit](https://github.com/MrVempiree/bounty-recon-kit) (11) ·
@@ -111,8 +112,8 @@ clipping skill, 50 unit + 20 self-test checks.
 - **Web & API security:** OWASP Top 10 / OWASP API risks, XSS, SQL
   injection, broken access control & BOLA/IDOR, CORS & browser trust
   flaws, subdomain takeover, JWT/crypto misuse, security headers
-- **Security automation:** Python (stdlib-first, zero-dependency where
-  possible), CI gates with `--fail-on` exit codes, JSON/Markdown
+- **Security automation:** Rust and Python (stdlib-first, zero-dependency
+  where possible), CI gates with `--fail-on` exit codes, JSON/Markdown
   reporting, offline unit tests with planted-vulnerability fixtures
 - **Building:** TypeScript / JavaScript, Node, Express, React, PostgreSQL
 - **AI security (secondary):** prompt injection & jailbreak testing,
@@ -131,32 +132,33 @@ A finding isn't real until it's reproduced, evidenced and written down.
 
 ## New tools — December 2026
 
-Five new checkers, published 17 Dec 2026 with verified test suites:
+Five checkers published 17 Dec 2026, four rebuilt in Rust on
+19 Dec 2026 (cart-logic-scan stays a Python teaching lab):
 [oauth-audit](https://github.com/MrVempiree/oauth-audit) — OAuth2/OIDC
-misconfiguration (65 tests) ·
+misconfiguration (Rust, 14 tests) ·
 [graphql-audit](https://github.com/MrVempiree/graphql-audit) — GraphQL
-security (45) ·
+security (Rust, 14) ·
 [bucket-hunter](https://github.com/MrVempiree/bucket-hunter) — S3/GCS/Azure
-storage exposure (48) ·
+storage exposure (Rust, 14) ·
 [cart-logic-scan](https://github.com/MrVempiree/cart-logic-scan) — e-commerce
 business-logic tampering: price, quantity and coupon abuse (45) ·
 [agent-shield](https://github.com/MrVempiree/agent-shield) — AI-agent / MCP
-tool abuse (70).
+tool abuse (Rust, 14).
 
 Latest, 19 Dec 2026: [vempire-bot](https://github.com/MrVempiree/vempire-bot) —
-security-first GitHub automation bot (PR risk scan, issue triage, CI
-diagnosis, community welcomes), 134 tests, CI green, v0.3.0 release.
+security-first GitHub automation bot (PR risk scan, Qwen4 AI review,
+issue triage, CI diagnosis, community welcomes, `/vempire` commands
+including contribute and quality), 188 tests, v0.5.0. Nine tools
+(fang-sast, bundle-secrets, takeover-check, cors-hunter, bucket-hunter,
+api-bola-scan, graphql-audit, oauth-audit, agent-shield) are now
+Rust-only in their original repos — 122 Rust tests in total.
 
 ---
 
 ## The numbers, itemised
 
-1,213 tests passing across 20 of my own repos, latest addition
-vempire-bot published 19 Dec 2026: fang-sast 136, web-security-labs 88,
-prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 69,
-tlsgrade 37, api-bola-scan 43, jailbreak-harness 25, mcp-vuln-scan 18,
-bundle-secrets 31, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
-ClipForge 70 (50 unit + 20 self-test), oauth-audit 65, graphql-audit 45, bucket-hunter 48, cart-logic-scan 45, agent-shield 70, vempire-bot 134. If a number here ever disagrees
+794 tests passing across 20 of my own repos, recounted
+19 Dec 2026 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 91, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 12, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 188. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ---
