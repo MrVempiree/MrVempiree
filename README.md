@@ -30,9 +30,9 @@ mrvempiree@gmail.com ·
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **794 automated tests passing across 20 of my public repos** —
+- **805 automated tests passing across 20 of my public repos** —
   itemised below; nine security tools rebuilt in Rust and
-  vempire-bot v0.5.0, 19 Dec 2026.
+  vempire-bot v0.6.0, 20 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. Verified credits and fixes
@@ -80,7 +80,7 @@ tool output (vulnledger's is illustrative — it is a tracker, not a scanner).
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Self-hostable findings-management platform (Express + PostgreSQL + React) — import, triage, assign, sanitised export. A tracker, not a scanner | API 12/12 · web 7/7 | [Demo](https://github.com/MrVempiree/vulnledger#demo) |
 | [cors-hunter](https://github.com/MrVempiree/cors-hunter) | Rust CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 14/14 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
 | [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | Rust API tester for BOLA/IDOR, broken auth, excessive data exposure & unbounded-list enumeration — safe, read-only, unauthenticated probes only | 15/15 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
-| [prompt-shield](https://github.com/MrVempiree/prompt-shield) | Prompt-injection & jailbreak testing for LLM apps — 42 probes, canary leak detection, graded report | 91/91 | [Demo](https://github.com/MrVempiree/prompt-shield#demo) |
+| [prompt-shield](https://github.com/MrVempiree/prompt-shield) | Prompt-injection & jailbreak testing for LLM apps — 42 probes, canary leak detection, graded report | 95/95 | [Demo](https://github.com/MrVempiree/prompt-shield#demo) |
 
 **How they fit together:** probe the target (cors-hunter, api-bola-scan) →
 learn the flaw by fixing it (web-security-labs) → review the code
@@ -145,10 +145,10 @@ business-logic tampering: price, quantity and coupon abuse (45) ·
 [agent-shield](https://github.com/MrVempiree/agent-shield) — AI-agent / MCP
 tool abuse (Rust, 14).
 
-Latest, 19 Dec 2026: [vempire-bot](https://github.com/MrVempiree/vempire-bot) —
+Latest, 20 Dec 2026: [vempire-bot](https://github.com/MrVempiree/vempire-bot) —
 security-first GitHub automation bot (PR risk scan, Qwen4 AI review,
 issue triage, CI diagnosis, community welcomes, `/vempire` commands
-including contribute and quality), 188 tests, v0.5.0. Nine tools
+including contribute and quality), 195 tests, v0.6.0. Nine tools
 (fang-sast, bundle-secrets, takeover-check, cors-hunter, bucket-hunter,
 api-bola-scan, graphql-audit, oauth-audit, agent-shield) are now
 Rust-only in their original repos — 122 Rust tests in total.
@@ -157,8 +157,8 @@ Rust-only in their original repos — 122 Rust tests in total.
 
 ## The numbers, itemised
 
-794 tests passing across 20 of my own repos, recounted
-19 Dec 2026 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 91, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 12, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 188. If a number here ever disagrees
+805 tests passing across 20 of my own repos, recounted
+20 Dec 2026 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 12, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 195. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ---
@@ -174,4 +174,4 @@ with a repo README, the repo README wins and this page gets fixed.
 | GitHub | [@MrVempiree](https://github.com/MrVempiree) |
 | Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
 
-*Profile updated 19 Dec 2026. Test. Verify. Report.*
+*Profile updated 20 Dec 2026. Test. Verify. Report.*
