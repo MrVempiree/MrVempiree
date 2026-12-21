@@ -174,4 +174,16 @@ with a repo README, the repo README wins and this page gets fixed.
 | GitHub | [@MrVempiree](https://github.com/MrVempiree) |
 | Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
 
+---
+
+## Using Vempire Bot?
+
+[Vempire Bot](https://github.com/MrVempiree/vempire-bot) is my
+security-first GitHub automation bot. No external adopters are listed
+yet — if you use it in your repository, open an issue or pull request
+there to be listed in
+[ADOPTERS.md](https://github.com/MrVempiree/vempire-bot/blob/main/ADOPTERS.md)
+with your repo link and how you use it. Listings need a public repo
+with the bot workflow present, so every entry stays verifiable.
+
 *Profile updated 20 Dec 2026. Test. Verify. Report.*
