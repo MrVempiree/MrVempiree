@@ -10,6 +10,7 @@ bug never gets skipped twice. Every claim below links to something you
 can check.
 
 [Portfolio](https://mrvempiree.github.io/portfolio/) ·
+[Resume](https://mrvempiree.github.io/portfolio/resume.html) ·
 [GitHub](https://github.com/MrVempiree) ·
 mrvempiree@gmail.com ·
 [Fiverr](https://www.fiverr.com/mrvempiree)
@@ -20,25 +21,21 @@ mrvempiree@gmail.com ·
 
 ---
 
-## Proof first
+## 30-second summary for recruiters
 
-- **External contribution, merged upstream:**
-  [PR #1 adding CVE-2020-36170 (Ultimate Member)](https://github.com/gravion-ux/wp-cve-hunter/pull/1)
-  to `gravion-ux/wp-cve-hunter`, merged 21 Nov 2026. This is currently my
-  main third-party proof — I state that plainly rather than padding it.
-  2 further upstream contributions open for review (CI green):
-  [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
-  and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
-  to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **805 automated tests passing across 20 of my public repos** —
-  itemised below; nine security tools rebuilt in Rust and
-  vempire-bot v0.6.0, 20 Dec 2026.
-- **Responsible disclosure as a habit:** findings are reproduced first,
-  then reported privately to the owner with evidence, impact and a
-  suggested fix. Authorised testing only. Recognition is listed below; private report details stay private.
-- **36 public repositories** (34 of my own, plus 2 forks), account
-  created 29 May 2026. The work is young; the test suites are how I make
-  it checkable anyway.
+| | |
+|---|---|
+| **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
+| **Proof** | Paytm Certificate of Appreciation · TourConnect written acknowledgement · dozens of valid Medium/High/Critical findings · HackerOne researcher (details below) |
+| **Builds** | 38 public repositories (35 of my own, plus 3 forks); 805 automated tests passing across 20 of my own repos, itemised below |
+| **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI agent with any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors, voice call and memory (21 Dec 2026) |
+| **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
+| **Contact** | mrvempiree@gmail.com · [portfolio](https://mrvempiree.github.io/portfolio/) · India, remote |
+
+**How I work:** `recon → test → verify → report`. Findings are
+reproduced first, then reported privately to the owner with evidence,
+impact and a suggested fix. Authorised testing only. Private report
+details stay private.
 
 ## Recognition
 
@@ -87,6 +84,9 @@ features — pattern-based SAST is not taint analysis, unauthenticated
 probes are not full API testing, and the READMEs say so.
 
 **Also worth a look:**
+[blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI
+agent (any-model API, 10 specialist sub-agents, bug-bounty workflow,
+connectors, voice call, memory), published 21 Dec 2026 ·
 [takeover-check](https://github.com/MrVempiree/takeover-check) —
 Rust subdomain-takeover checker (25 services), 13/13 tests ·
 [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) — self-hosted
@@ -183,4 +183,4 @@ there to be listed in
 with your repo link and how you use it. Listings need a public repo
 with the bot workflow present, so every entry stays verifiable.
 
-*Profile updated 20 Dec 2026. Test. Verify. Report.*
+*Profile updated 21 Dec 2026. Test. Verify. Report.*
