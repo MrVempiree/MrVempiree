@@ -27,7 +27,7 @@ mrvempiree@gmail.com ·
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
 | **Proof** | Paytm Certificate of Appreciation · TourConnect written acknowledgement · dozens of valid Medium/High/Critical findings · HackerOne researcher (details below) |
-| **Builds** | 38 public repositories (35 of my own, plus 3 forks); 805 automated tests passing across 20 of my own repos, itemised below |
+| **Builds** | 40 public repositories (35 of my own, plus 5 forks); 1,308 automated tests passing across 21 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI agent with any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors, voice call and memory (21 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
 | **Contact** | mrvempiree@gmail.com · [portfolio](https://mrvempiree.github.io/portfolio/) · India, remote |
@@ -52,7 +52,7 @@ details stay private.
   Operations, TourConnect.
 - **Dozens of valid Medium, High and Critical vulnerabilities** found
   and responsibly reported across web applications, APIs and WordPress
-  plugins (as of 21 December 2026).
+  plugins (as of 22 December 2026).
 - **HackerOne** — researcher account
   [@mrvempire](https://hackerone.com/mrvempire); reports submitted
   through HackerOne Vulnerability Disclosure Programs and under review.
@@ -96,7 +96,7 @@ monorepo, 80/80 tests, CI green ·
 clipping skill, 50 unit + 20 self-test checks.
 
 **December 2026 wave:**
-[bundle-secrets](https://github.com/MrVempiree/bundle-secrets) (Rust, 12 tests) ·
+[bundle-secrets](https://github.com/MrVempiree/bundle-secrets) (Rust, 16 tests) ·
 [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) (18) ·
 [tlsgrade](https://github.com/MrVempiree/tlsgrade) (37) ·
 [bounty-recon-kit](https://github.com/MrVempiree/bounty-recon-kit) (11) ·
@@ -142,10 +142,10 @@ business-logic tampering: price, quantity and coupon abuse (45) ·
 [agent-shield](https://github.com/MrVempiree/agent-shield) — AI-agent / MCP
 tool abuse (Rust, 14).
 
-Latest, 20 Dec 2026: [vempire-bot](https://github.com/MrVempiree/vempire-bot) —
+Latest, 21 Dec 2026: [vempire-bot](https://github.com/MrVempiree/vempire-bot) —
 security-first GitHub automation bot (PR risk scan, Qwen4 AI review,
 issue triage, CI diagnosis, community welcomes, `/vempire` commands
-including contribute and quality), 195 tests, v0.6.0. Nine tools
+including contribute and quality), 252 tests, v0.7.0. Nine tools
 (fang-sast, bundle-secrets, takeover-check, cors-hunter, bucket-hunter,
 api-bola-scan, graphql-audit, oauth-audit, agent-shield) are now
 Rust-only in their original repos — 122 Rust tests in total.
@@ -154,8 +154,8 @@ Rust-only in their original repos — 122 Rust tests in total.
 
 ## The numbers, itemised
 
-805 tests passing across 20 of my own repos, recounted
-20 Dec 2026 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 12, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 195. If a number here ever disagrees
+1,308 tests passing across 21 of my own repos, recounted
+22 Dec 2026 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 16, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 252, blanc-agent 442. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ---
@@ -183,4 +183,4 @@ there to be listed in
 with your repo link and how you use it. Listings need a public repo
 with the bot workflow present, so every entry stays verifiable.
 
-*Profile updated 21 Dec 2026. Test. Verify. Report.*
+*Profile updated 22 Dec 2026. Test. Verify. Report.*
