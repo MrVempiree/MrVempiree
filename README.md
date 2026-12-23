@@ -151,6 +151,30 @@ with a repo README, the repo README wins and this page gets fixed.
 
 ---
 
+## SECURITY REVIEW — WORK WITH ME
+
+I am Lavish Gangwar, a Cybersecurity Researcher. I help product teams find and fix real vulnerabilities in web apps, APIs, and WordPress plugins — with clear evidence, impact, and a suggested fix for every finding.
+
+My security and development team works at rates **10% below market rate**, without cutting corners on depth or reporting quality.
+
+**Audit packages:**
+
+| Package | Scope | Price |
+|---|---|---|
+| Basic audit | One plugin or one focused feature area | $80 |
+| Standard audit | Full plugin / small web app, all major bug classes | $200 |
+| Deep audit | Full product surface, API + auth + business logic | $400 |
+
+**What you get:**
+- Valid findings only, with evidence and impact
+- A suggested fix for every finding
+- One free recheck after you ship the fix
+- Private disclosure — nothing is published before your fix is live
+
+**Worked with me?** Leave a review here: [Leave a review — security reviews & responsible disclosures](https://github.com/MrVempiree/MrVempiree/issues/8)
+
+---
+
 ## Hire me / contact
 
 |  |  |
