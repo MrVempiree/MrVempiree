@@ -161,9 +161,9 @@ My security and development team works at rates **10% below market rate**, witho
 
 | Package | Scope | Price |
 |---|---|---|
-| Basic audit | One plugin or one focused feature area | $80 |
-| Standard audit | Full plugin / small web app, all major bug classes | $200 |
-| Deep audit | Full product surface, API + auth + business logic | $400 |
+| Basic audit | One plugin or one focused feature area | $200-250 |
+| Standard audit | Full plugin / small web app, all major bug classes | $400-500 |
+| Deep audit | Full product surface, API + auth + business logic | $800-1000 |
 
 **What you get:**
 - Valid findings only, with evidence and impact
