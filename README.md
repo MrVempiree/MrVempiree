@@ -26,7 +26,7 @@ mrvempiree@gmail.com ·
 | | |
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
-| **Proof** | Paytm Certificate of Appreciation · 5 vendor changelog credits (details below) |
+| **Proof** | Paytm Certificate of Appreciation · 1 vendor changelog credit (details below) |
 | **Builds** | 40 public repositories (35 of my own, plus 5 forks); 1,308 automated tests passing across 21 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI agent with any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors, voice call and memory (21 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
@@ -37,18 +37,12 @@ reproduced first, then reported privately to the owner with evidence,
 impact and a suggested fix. Authorised testing only. Private report
 details stay private.
 
-## Vendor credits — 5 changelog credits
+## Vendor credits — 1 changelog credit
 
 Paytm certificate first; each changelog credit below names Lavish Gangwar in the vendor's own changelog — click and check:
 
 1. Paytm — Certificate of Appreciation, 21 December 2026
-2. [Presentero 1.4.3](https://wordpress.org/plugins/presentero-gift-cards-for-woocommerce/) — gift card created without payment on Cash on Delivery orders, fixed 22 December 2026
-3. [Events Manager 7.8](https://wp-events-plugin.com/blog/2026/12/01/7-8-and-3-13/) — authorization bypass affecting deletion of repeating events, 1 December 2026
-4. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — information disclosure of password-protected locations, 4 December 2026
-5. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — access control issue with repeating event dates, 4 December 2026
-6. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — authorization bypass deleting repeating events, 4 December 2026
-
-<img src="banner-strip.svg" alt="TEST. VERIFY. REPORT." width="100%"/>
+2. [WPC eGift Cards 2.0.1](https://wordpress.org/plugins/wpc-egift-cards/#developers) — partial refunds over-credited the gift card (cash refund plus full card credit), fixed 24 December 2026
 
 ---
 
