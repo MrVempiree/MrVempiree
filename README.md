@@ -189,6 +189,7 @@ My security and development team works at rates **10% below market rate**, witho
 | Portfolio | [mrvempiree.github.io/portfolio](https://mrvempiree.github.io/portfolio/) |
 | GitHub | [@MrVempiree](https://github.com/MrVempiree) |
 | Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
+| Instagram | [@lavish_x36](https://www.instagram.com/lavish_x36) |
 
 ---
 
