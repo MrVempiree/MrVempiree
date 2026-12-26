@@ -37,8 +37,8 @@ mrvempiree@gmail.com ·
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
 | **Proof** | Paytm Certificate of Appreciation · 1 vendor changelog credit (details below) |
-| **Builds** | 40 public repositories (35 of my own, plus 5 forks); 1,314 automated tests passing across 21 of my own repos, itemised below |
-| **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI agent with any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors, voice call and memory (21 Dec 2026) |
+| **Builds** | 42 public repositories (37 of my own, plus 5 forks), 40 stars on my own repos; 1,139 automated tests passing across 21 of my own repos, itemised below |
+| **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — fully terminal-based personal AI agent — any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors and memory, no web UI (terminal rebuild 26 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
 | **Contact** | mrvempiree@gmail.com · [portfolio](https://mrvempiree.github.io/portfolio/) · India, remote |
 
@@ -80,8 +80,8 @@ probes are not full API testing, and the READMEs say so.
 
 **Also worth a look:**
 [blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI
-agent (any-model API, 10 specialist sub-agents, bug-bounty workflow,
-connectors, voice call, memory), published 21 Dec 2026 ·
+agent (fully terminal-based, any-model API, 10 specialist
+sub-agents, bug-bounty workflow, connectors, memory), terminal rebuild 26 Dec 2026 ·
 [takeover-check](https://github.com/MrVempiree/takeover-check) —
 Rust subdomain-takeover checker (25 services), 13/13 tests ·
 [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) — self-hosted
@@ -149,8 +149,8 @@ Rust-only in their original repos — 122 Rust tests in total.
 
 ## The numbers, itemised
 
-1,314 tests passing across 21 of my own repos, recounted
-25 Dec 2026 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 16, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 258, blanc-agent 442. If a number here ever disagrees
+1,139 tests passing across 21 of my own repos, recounted
+26 Dec 2026 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 16, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 258, blanc-agent 267. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ---
@@ -190,6 +190,7 @@ My security and development team works at rates **10% below market rate**, witho
 | GitHub | [@MrVempiree](https://github.com/MrVempiree) |
 | Fiverr | [mrvempiree](https://www.fiverr.com/mrvempiree) |
 | Instagram | [@lavish_x36](https://www.instagram.com/lavish_x36) |
+| X | [@MrVempiree](https://x.com/MrVempiree) |
 
 ---
 
