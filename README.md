@@ -2,6 +2,8 @@
 
 # Lavish Gangwar — Cybersecurity Researcher
 
+**Official profile of Lavish Gangwar** — [Lavish Gangwar profile](https://mrvempiree.github.io/portfolio/lavish-gangwar.html) · [Portfolio](https://mrvempiree.github.io/portfolio/) · [GitHub: @MrVempiree](https://github.com/MrVempiree)
+
 **Web & API Security · Bug Bounty · AI Security · Rust + Python Security Automation · India, open to remote**
 
 Also known as **Mr Vempire** (**MrVempiree** / **Vempire**) — Lavish Gangwar, Cybersecurity Researcher, ethical hacker and bug bounty hunter based in Bareilly, India. Part of the [Gravion Team](https://mrvempiree.github.io/portfolio/gravion-team.html) with Priyanshu Kumar Thakur ([gravion-ux](https://github.com/gravion-ux)) — cybersecurity, penetration testing, AI security and LLM security.
