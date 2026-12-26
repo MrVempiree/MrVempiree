@@ -1,8 +1,10 @@
-<img src="https://raw.githubusercontent.com/MrVempiree/portfolio/main/New%20premium%20banner.png" alt="Lavish Gangwar — Cybersecurity Researcher" width="100%"/>
+<img src="https://raw.githubusercontent.com/MrVempiree/portfolio/main/New%20premium%20banner.png" alt="Lavish Gangwar (Mr Vempire / MrVempiree) — Cybersecurity Researcher, Bareilly, India" width="100%"/>
 
 # Lavish Gangwar — Cybersecurity Researcher
 
 **Web & API Security · Bug Bounty · AI Security · Rust + Python Security Automation · India, open to remote**
+
+Also known as **Mr Vempire** (**MrVempiree** / **Vempire**) — Lavish Gangwar, Cybersecurity Researcher based in Bareilly, India.
 
 I find web, API and AI-application flaws, reproduce them in a lab first,
 and build the open-source tools that automate those checks — so the same
@@ -13,7 +15,8 @@ can check.
 [Resume](https://mrvempiree.github.io/portfolio/resume.html) ·
 [GitHub](https://github.com/MrVempiree) ·
 mrvempiree@gmail.com ·
-[Fiverr](https://www.fiverr.com/mrvempiree)
+[Fiverr](https://www.fiverr.com/mrvempiree) ·
+[X](https://x.com/MrVempiree)
 
 > **Open to work:** Cybersecurity Researcher roles (remote
 > preferred) and authorised freelance web / API / AI-chatbot security
@@ -192,4 +195,4 @@ there to be listed in
 with your repo link and how you use it. Listings need a public repo
 with the bot workflow present, so every entry stays verifiable.
 
-*Profile updated 25 Dec 2026. Test. Verify. Report.*
+*Profile updated 26 Dec 2026. Test. Verify. Report.*
