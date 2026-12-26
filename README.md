@@ -36,7 +36,7 @@ mrvempiree@gmail.com ·
 | | |
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
-| **Proof** | Paytm Certificate of Appreciation · 1 vendor changelog credit (details below) |
+| **Proof** | Paytm Certificate of Appreciation · 13 vendor changelog credits (details below) |
 | **Builds** | 42 public repositories (37 of my own, plus 5 forks), 40 stars on my own repos; 1,139 automated tests passing across 21 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — fully terminal-based personal AI agent — any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors and memory, no web UI (terminal rebuild 26 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
@@ -47,12 +47,24 @@ reproduced first, then reported privately to the owner with evidence,
 impact and a suggested fix. Authorised testing only. Private report
 details stay private.
 
-## Vendor credits — 1 changelog credit
+## Vendor credits — 13 changelog credits + Paytm certificate
 
 Paytm certificate first; each changelog credit below names Lavish Gangwar in the vendor's own changelog — click and check:
 
 1. Paytm — Certificate of Appreciation, 21 December 2026
-2. [WPC eGift Cards 2.0.1](https://wordpress.org/plugins/wpc-egift-cards/#developers) — partial refunds over-credited the gift card (cash refund plus full card credit), fixed 24 December 2026
+2. [Presentero Gift Cards 1.4.3](https://propluginslab.io/shop/plugins/free-plugins/presentero-gift-cards-for-woocommerce-free/) — cash-on-delivery gift card could be created without payment, fixed 22 December 2026
+3. [Events Manager 7.8](https://wp-events-plugin.com/blog/2026/12/01/7-8-and-3-13/) — authorization bypass in deleting repeating events, fixed 1 December 2026
+4. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — information disclosure of password-protected locations, fixed 4 December 2026
+5. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — access control flaw on repeating-event passwords, fixed 4 December 2026
+6. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — authorization bypass deleting repeating events, fixed 4 December 2026
+7. [WPC eGift Cards 2.0.1](https://wordpress.org/plugins/wpc-egift-cards/#developers) — partial refunds over-credited the gift card (cash refund plus full card credit), fixed 24 December 2026
+8. [WPC Coupon Listing 1.4.3](https://wordpress.org/plugins/wpc-coupon-listing/#developers) — email-restricted coupon codes could be disclosed, fixed 25 December 2026
+9. [WPS Hide Login 1.9.24](https://wordpress.org/plugins/wps-hide-login/#developers) — security fix, 22 December 2026
+10. [MStore API 4.24.1](https://wordpress.org/plugins/mstore-api/#developers) — 2C2P payment amount and currency now verified against the order, 24 December 2026
+11. [Easy Invoice 2.4.15](https://wordpress.org/plugins/easy-invoice/#developers) — privately disclosed with a working reproduction, 24 December 2026
+12. [Direct Payments for WooCommerce 3.0.2](https://wordpress.org/plugins/direct-payments-for-woocommerce/#developers) — Stripe webhook secret handling fix
+13. [Customer Wallet & Loyalty Points 1.1.1](https://wordpress.org/plugins/digages-customer-wallet/#developers) — wallet top-up payment completion fix
+14. [Store Credit for WooCommerce 1.0.63](https://wordpress.org/plugins/store-credit-for-woocommerce/#developers) — coupon email verification issue
 
 ---
 
