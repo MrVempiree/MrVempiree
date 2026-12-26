@@ -4,7 +4,7 @@
 
 **Web & API Security · Bug Bounty · AI Security · Rust + Python Security Automation · India, open to remote**
 
-Also known as **Mr Vempire** (**MrVempiree** / **Vempire**) — Lavish Gangwar, Cybersecurity Researcher based in Bareilly, India.
+Also known as **Mr Vempire** (**MrVempiree** / **Vempire**) — Lavish Gangwar, Cybersecurity Researcher, ethical hacker and bug bounty hunter based in Bareilly, India. Part of the [Gravion Team](https://mrvempiree.github.io/portfolio/gravion-team.html) with Priyanshu Kumar Thakur ([gravion-ux](https://github.com/gravion-ux)) — cybersecurity, penetration testing, AI security and LLM security.
 
 I find web, API and AI-application flaws, reproduce them in a lab first,
 and build the open-source tools that automate those checks — so the same
@@ -12,6 +12,11 @@ bug never gets skipped twice. Every claim below links to something you
 can check.
 
 [Portfolio](https://mrvempiree.github.io/portfolio/) ·
+[Cybersecurity Researcher in Bareilly](https://mrvempiree.github.io/portfolio/cybersecurity-researcher-bareilly.html) ·
+[Bug Bounty Hunter](https://mrvempiree.github.io/portfolio/bug-bounty-hunter-bareilly.html) ·
+[Blanc AI](https://mrvempiree.github.io/portfolio/blanc-ai.html) ·
+[Vempire Bot](https://mrvempiree.github.io/portfolio/vempire-bot.html) ·
+[Gravion Team](https://mrvempiree.github.io/portfolio/gravion-team.html) ·
 [Resume](https://mrvempiree.github.io/portfolio/resume.html) ·
 [GitHub](https://github.com/MrVempiree) ·
 mrvempiree@gmail.com ·
@@ -94,14 +99,14 @@ clipping skill, 50 unit + 20 self-test checks.
 
 ## Skills
 
-- **Web & API security:** OWASP Top 10 / OWASP API risks, XSS, SQL
+- **Cybersecurity / ethical hacking:** penetration testing, bug bounty hunting, OWASP Top 10 / OWASP API risks, XSS, SQL
   injection, broken access control & BOLA/IDOR, CORS & browser trust
   flaws, subdomain takeover, JWT/crypto misuse, security headers
 - **Security automation:** Rust and Python (stdlib-first, zero-dependency
   where possible), CI gates with `--fail-on` exit codes, JSON/Markdown
   reporting, offline unit tests with planted-vulnerability fixtures
 - **Building:** TypeScript / JavaScript, Node, Express, React, PostgreSQL
-- **AI security (secondary):** prompt injection & jailbreak testing,
+- **AI security / LLM security (secondary):** prompt injection & jailbreak testing,
   canary leak detection, MCP/agent tool-abuse checks
 - **Tools & workflow:** Burp Suite, Git/GitHub, responsible disclosure
   with evidence, impact and a suggested fix in every report
