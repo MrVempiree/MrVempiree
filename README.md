@@ -36,7 +36,7 @@ mrvempiree@gmail.com ·
 | | |
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
-| **Proof** | Paytm Certificate of Appreciation · 13 vendor changelog credits (details below) |
+| **Proof** | Paytm Certificate of Appreciation · 14 vendor changelog credits (details below) |
 | **Builds** | 42 public repositories (37 of my own, plus 5 forks), 40 stars on my own repos; 1,159 automated tests passing across 22 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — fully terminal-based personal AI agent — any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors and memory, no web UI (terminal rebuild 26 Dec 2026); [pocket-agent](https://github.com/MrVempiree/pocket-agent) — control a laptop AI coding agent from phone chat, QR pairing, end-to-end encrypted, 15/15 tests (26 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
@@ -47,7 +47,7 @@ reproduced first, then reported privately to the owner with evidence,
 impact and a suggested fix. Authorised testing only. Private report
 details stay private.
 
-## Vendor credits — 13 changelog credits + Paytm certificate
+## Vendor credits — 14 changelog credits + Paytm certificate
 
 Paytm certificate first; each changelog credit below names Lavish Gangwar in the vendor's own changelog — click and check:
 
@@ -65,6 +65,7 @@ Paytm certificate first; each changelog credit below names Lavish Gangwar in the
 12. [Direct Payments for WooCommerce 3.0.2](https://wordpress.org/plugins/direct-payments-for-woocommerce/#developers) — Stripe webhook secret handling fix
 13. [Customer Wallet & Loyalty Points 1.1.1](https://wordpress.org/plugins/digages-customer-wallet/#developers) — wallet top-up payment completion fix
 14. [Store Credit for WooCommerce 1.0.63](https://wordpress.org/plugins/store-credit-for-woocommerce/#developers) — coupon email verification issue
+15. [HT Contact Form 2.11.2](https://wordpress.org/plugins/ht-contactform/#developers) — file upload fields now enforce allowed file types, maximum file size and file count on the server, fixed 20 December 2026
 
 ---
 
