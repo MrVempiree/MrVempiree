@@ -37,7 +37,7 @@ mrvempiree@gmail.com ·
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
 | **Proof** | Paytm Certificate of Appreciation · 16 vendor credits — 14 changelog + 2 CubeCart advisory ([proof page](https://mrvempiree.github.io/portfolio/credits.html)) |
-| **Builds** | 42 public repositories (37 of my own, plus 5 forks), 41 stars on my own repos; 1,159 automated tests passing across 22 of my own repos, itemised below |
+| **Builds** | 41 public repositories (37 of my own, plus 4 forks), 41 stars on my own repos; 1,159 automated tests passing across 22 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — fully terminal-based personal AI agent — any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors and memory, no web UI (terminal rebuild 26 Dec 2026); [pocket-agent](https://github.com/MrVempiree/pocket-agent) — control a laptop AI coding agent from phone chat, QR pairing, end-to-end encrypted, 15/15 tests (26 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
 | **Contact** | mrvempiree@gmail.com · [portfolio](https://mrvempiree.github.io/portfolio/) · India, remote |
