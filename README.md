@@ -36,7 +36,7 @@ mrvempiree@gmail.com ·
 | | |
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
-| **Proof** | Paytm Certificate of Appreciation · 17 vendor credits — 15 changelog + 2 CubeCart advisory ([proof page](https://mrvempiree.github.io/portfolio/credits.html)) |
+| **Proof** | Paytm Certificate of Appreciation · 19 vendor credits — 17 changelog + 2 CubeCart advisory ([proof page](https://mrvempiree.github.io/portfolio/credits.html)) |
 | **Builds** | 41 public repositories (37 of my own, plus 4 forks), 41 stars on my own repos; 1,159 automated tests passing across 22 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — fully terminal-based personal AI agent — any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors and memory, no web UI (terminal rebuild 26 Dec 2026); [pocket-agent](https://github.com/MrVempiree/pocket-agent) — control a laptop AI coding agent from phone chat, QR pairing, end-to-end encrypted, 15/15 tests (26 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
@@ -47,7 +47,7 @@ reproduced first, then reported privately to the owner with evidence,
 impact and a suggested fix. Authorised testing only. Private report
 details stay private.
 
-## Vendor credits — 17 vendor credits + Paytm certificate
+## Vendor credits — 19 vendor credits + Paytm certificate
 
 Paytm certificate first; each credit below names Lavish Gangwar in the vendor's own changelog or GitHub Security Advisory — click and check:
 
@@ -70,6 +70,9 @@ Paytm certificate first; each credit below names Lavish Gangwar in the vendor's 
 17. [CubeCart 6.8.8 — GHSA-r986-7rrg-373m](https://github.com/cubecart/v6/security/advisories/GHSA-r986-7rrg-373m) — coupon-per-customer limit never recorded, unlimited coupon reuse, fixed 28 December 2026, advisory credit Lavish Gangwar
 
 18. [Re Gallery 1.20.30](https://wordpress.org/plugins/regallery/#developers) — REST API access to non-public and password-protected galleries restricted to authorized users, and capability and publish-status checks enforced when creating galleries via AJAX, fixed 29 December 2026
+
+19. [Event Tickets with Ticket Scanner 3.6.2](https://wordpress.org/plugins/event-tickets-with-ticket-scanner/#developers) — congress section password attempt limit now locks after five wrong attempts, fixed 29 December 2026
+20. [Vollstart Appointment Desk 1.1.2](https://wordpress.org/plugins/vollstart-appointment-desk/#developers) — cockpit access now requires a cockpit-scoped token, fixed 29 December 2026
 
 Full proof list: [Security credits and proof](https://mrvempiree.github.io/portfolio/credits.html)
 
