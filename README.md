@@ -36,7 +36,7 @@ mrvempiree@gmail.com ·
 | | |
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
-| **Proof** | Paytm Certificate of Appreciation · 23 vendor credits — 21 changelog + 2 CubeCart advisory ([proof page](https://mrvempiree.github.io/portfolio/credits.html)) |
+| **Proof** | Paytm Certificate of Appreciation · 24 vendor credits — 22 changelog + 2 CubeCart advisory ([proof page](https://mrvempiree.github.io/portfolio/credits.html)) |
 | **Builds** | 41 public repositories (37 of my own, plus 4 forks), 41 stars on my own repos; 1,159 automated tests passing across 22 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — fully terminal-based personal AI agent — any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors and memory, no web UI (terminal rebuild 26 Dec 2026); [pocket-agent](https://github.com/MrVempiree/pocket-agent) — control a laptop AI coding agent from phone chat, QR pairing, end-to-end encrypted, 15/15 tests (26 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
@@ -47,7 +47,7 @@ reproduced first, then reported privately to the owner with evidence,
 impact and a suggested fix. Authorised testing only. Private report
 details stay private.
 
-## Vendor credits — 23 vendor credits + Paytm certificate
+## Vendor credits — 24 vendor credits + Paytm certificate
 
 Paytm certificate first; each credit below names Lavish Gangwar in the vendor's own changelog or GitHub Security Advisory — click and check:
 
@@ -77,6 +77,7 @@ Paytm certificate first; each credit below names Lavish Gangwar in the vendor's 
 22. [Ultimate Addons for Elementor 2.9.10](https://wordpress.org/plugins/header-footer-elementor/#developers) — security fix responsibly disclosed to the Brainstorm Force team, fixed 28 December 2026
 23. [Appointment Booking Calendar 1.4.15](https://wordpress.org/plugins/appointment-booking-calendar/#developers) — server-side validation for time-slot availability, booking quantities and pricing improved
 24. [Bookyzo – Booking & Appointments 1.0.4](https://wordpress.org/plugins/bookyzo/#developers) — a new customer account now shows bookings only after its email address is confirmed, fixed 28 December 2026
+25. [UserCraft Membership 1.2.6](https://wordpress.org/plugins/usercraft-membership/#developers) — restricted posts and pages no longer expose their content or excerpts through the REST API, feeds, excerpts or search, fixed 31 December 2026
 
 Full proof list: [Security credits and proof](https://mrvempiree.github.io/portfolio/credits.html)
 
