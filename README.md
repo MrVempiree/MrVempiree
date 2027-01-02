@@ -36,7 +36,7 @@ mrvempiree@gmail.com ·
 | | |
 |---|---|
 | **Role** | Cybersecurity Researcher — web & API security, bug bounty, AI security |
-| **Proof** | Paytm Certificate of Appreciation · 26 vendor credits — 24 changelog + 2 CubeCart advisory ([proof page](https://mrvempiree.github.io/portfolio/credits.html)) |
+| **Proof** | Paytm Certificate of Appreciation · 28 vendor credits — 26 changelog + 2 CubeCart advisory ([proof page](https://mrvempiree.github.io/portfolio/credits.html)) |
 | **Builds** | 41 public repositories (37 of my own, plus 4 forks), 41 stars on my own repos; 1,159 automated tests passing across 22 of my own repos, itemised below |
 | **Latest** | [blanc-agent](https://github.com/MrVempiree/blanc-agent) — fully terminal-based personal AI agent — any-model API, 10 specialist sub-agents, bug-bounty workflow, connectors and memory, no web UI (terminal rebuild 26 Dec 2026); [pocket-agent](https://github.com/MrVempiree/pocket-agent) — control a laptop AI coding agent from phone chat, QR pairing, end-to-end encrypted, 15/15 tests (26 Dec 2026) |
 | **Upstream** | [PR #1 adding CVE-2020-36170](https://github.com/gravion-ux/wp-cve-hunter/pull/1) merged into `gravion-ux/wp-cve-hunter` (21 Nov 2026); PR #26 and PR #27 open for review, CI green, not merged yet |
@@ -47,7 +47,7 @@ reproduced first, then reported privately to the owner with evidence,
 impact and a suggested fix. Authorised testing only. Private report
 details stay private.
 
-## Vendor credits — 26 vendor credits + Paytm certificate
+## Vendor credits — 28 vendor credits + Paytm certificate
 
 Paytm certificate first; each credit below names Lavish Gangwar in the vendor's own changelog or GitHub Security Advisory — click and check:
 
@@ -80,6 +80,8 @@ Paytm certificate first; each credit below names Lavish Gangwar in the vendor's 
 25. [UserCraft Membership 1.2.6](https://wordpress.org/plugins/usercraft-membership/#developers) — restricted posts and pages no longer expose their content or excerpts through the REST API, feeds, excerpts or search, fixed 31 December 2026
 26. [WPSchoolPress 2.3.0](https://wordpress.org/plugins/wpschoolpress/#developers) — security issue responsibly reported by Lavish Gangwar, fixed 1 January 2027
 27. [Deposet 1.1.6](https://wordpress.org/plugins/deposet/#developers) — login and user-role deposit restrictions are now enforced on add to cart and at checkout, fixed in 1.1.6
+28. [Pricing Table – Block 2.1.8](https://wordpress.org/plugins/b-pricing-table/#developers) — security issue reported by Lavish Gangwar, fixed in 2.1.8
+29. [Invite Anyone 1.4.11](https://wordpress.org/plugins/invite-anyone/) — improved permission checks when inviting and uninviting group members via AJAX, discovered and privately reported by Lavish Gangwar, fixed in 1.4.11
 
 Full proof list: [Security credits and proof](https://mrvempiree.github.io/portfolio/credits.html)
 
